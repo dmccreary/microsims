@@ -343,9 +343,9 @@ The standardization skill turns this checklist into a scored rubric. It awards p
 title: "H-Bridge Circuit"
 description: "Click the four knife switches of an H-bridge, ..."
 quality_score: 95
-image: /sims/h-bridge/h-bridge.png
-og:image: /sims/h-bridge/h-bridge.png
-twitter:image: /sims/h-bridge/h-bridge.png
+image: microsims-old/h-bridge/h-bridge.png
+og:image: microsims-old/h-bridge/h-bridge.png
+twitter:image: microsims-old/h-bridge/h-bridge.png
 social:
    cards: false
 status: implemented

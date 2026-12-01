@@ -1,7 +1,7 @@
 ---
 title: Instructional Design Checkpoint Navigator
 description: A clickable Mermaid flowchart of the instructional design checkpoint in which you run the checkpoint on four sample specifications, compare your path with the recommended one, and see the completed decision block.
-image: /sims/design-checkpoint-navigator/design-checkpoint-navigator.png
+image: sims/design-checkpoint-navigator/design-checkpoint-navigator.png
 og:image: /sims/design-checkpoint-navigator/design-checkpoint-navigator.png
 twitter:image: /sims/design-checkpoint-navigator/design-checkpoint-navigator.png
 social:

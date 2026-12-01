@@ -1,7 +1,7 @@
 ---
 title: Calibration Curve Lab
 description: Build a reliability curve from a seeded synthetic cohort, read its bin counts, and diagnose whether a knowledge-tracing forecast is overconfident, underconfident or well calibrated.
-image: /sims/fidelity-calibration-curve-lab/fidelity-calibration-curve-lab.png
+image: sims/fidelity-calibration-curve-lab/fidelity-calibration-curve-lab.png
 og:image: /sims/fidelity-calibration-curve-lab/fidelity-calibration-curve-lab.png
 twitter:image: /sims/fidelity-calibration-curve-lab/fidelity-calibration-curve-lab.png
 social:

@@ -2,7 +2,7 @@
 title: Sierpinski
 description: An interactive MicroSim demonstrating sierpinski.
 quality_score: 37
-image: /microsims-old/sierpinski/serpinski.png
+image: microsims-old/sierpinski/serpinski.png
 og:image: /microsims-old/sierpinski/serpinski.png
 twitter:image: /microsims-old/sierpinski/serpinski.png
 social:

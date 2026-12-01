@@ -1,7 +1,7 @@
 ---
 title: Iframe Resize Message Stepper
 description: Step through the iframe auto-height protocol and compare a fixed height, a runtime resize message and a pinned infobox by watching where the controls land.
-image: /sims/iframe-resize-message-stepper/iframe-resize-message-stepper.png
+image: sims/iframe-resize-message-stepper/iframe-resize-message-stepper.png
 og:image: /sims/iframe-resize-message-stepper/iframe-resize-message-stepper.png
 twitter:image: /sims/iframe-resize-message-stepper/iframe-resize-message-stepper.png
 social:

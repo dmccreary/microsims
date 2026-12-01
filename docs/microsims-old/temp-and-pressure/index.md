@@ -2,7 +2,7 @@
 title: Temperature and Pressure
 description: A MicroSim demonstrating the relationship between temperature, molecular motion, and gas pressure with visual ice/fire indicators.
 quality_score: 95
-image: /microsims-old/temp-and-pressure/temp-and-pressure.png
+image: microsims-old/temp-and-pressure/temp-and-pressure.png
 og:image: /microsims-old/temp-and-pressure/temp-and-pressure.png
 twitter:image: /microsims-old/temp-and-pressure/temp-and-pressure.png
 social:

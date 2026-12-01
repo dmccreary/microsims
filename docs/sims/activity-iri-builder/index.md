@@ -1,7 +1,7 @@
 ---
 title: Activity IRI Builder
 description: Construct the activity IRI for a page, a control, a diagram node or a question from the canonical site_url, and diagnose five common mistakes by watching one learner's visit split into two rows in a store.
-image: /sims/activity-iri-builder/activity-iri-builder.png
+image: sims/activity-iri-builder/activity-iri-builder.png
 og:image: /sims/activity-iri-builder/activity-iri-builder.png
 twitter:image: /sims/activity-iri-builder/activity-iri-builder.png
 social:

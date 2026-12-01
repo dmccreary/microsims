@@ -1,7 +1,7 @@
 ---
 title: Coordinate System Explorer
 description: Read mouseX and mouseY on a labeled p5.js pixel grid, then calculate where a height on a meter scale lands, including the y flip, and check the answer against the filled-in map() call.
-image: /sims/p5-coordinate-system-explorer/p5-coordinate-system-explorer.png
+image: sims/p5-coordinate-system-explorer/p5-coordinate-system-explorer.png
 og:image: /sims/p5-coordinate-system-explorer/p5-coordinate-system-explorer.png
 twitter:image: /sims/p5-coordinate-system-explorer/p5-coordinate-system-explorer.png
 social:

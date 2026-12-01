@@ -1,7 +1,7 @@
 ---
 title: Claim Bucket Sorter
 description: Drag twelve invented evidence records into the four verification buckets, VERIFIED, DIRECTIONAL, QUALITATIVE-ONLY and REJECTED, and read the rule that decides each case.
-image: /sims/claim-bucket-sorter/claim-bucket-sorter.png
+image: sims/claim-bucket-sorter/claim-bucket-sorter.png
 og:image: /sims/claim-bucket-sorter/claim-bucket-sorter.png
 twitter:image: /sims/claim-bucket-sorter/claim-bucket-sorter.png
 social:

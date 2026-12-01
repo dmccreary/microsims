@@ -2,7 +2,7 @@
 title: Sound Spectrum Analyzer
 description: A MicroSim that shows the frequency spectrum of sound coming in from a microphone using the p5.js fft library.
 quality_score: 75
-image: /microsims-old/sound-spectrum-analyzer/sound-spectrum-analyzer.png
+image: microsims-old/sound-spectrum-analyzer/sound-spectrum-analyzer.png
 og:image: /microsims-old/sound-spectrum-analyzer/sound-spectrum-analyzer.png
 twitter:image: /microsims-old/sound-spectrum-analyzer/sound-spectrum-analyzer.png
 social:

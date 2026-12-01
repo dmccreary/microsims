@@ -1,7 +1,7 @@
 ---
 title: Partition Key Simulator
 description: Route a burst of xAPI statements into event-stream partitions by district, by district and learner, or with no key, and compare the load on each partition lane with the order in which the processor reads each learner's statements.
-image: /sims/partition-key-simulator/partition-key-simulator.png
+image: sims/partition-key-simulator/partition-key-simulator.png
 og:image: /sims/partition-key-simulator/partition-key-simulator.png
 twitter:image: /sims/partition-key-simulator/partition-key-simulator.png
 social:

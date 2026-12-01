@@ -1,7 +1,7 @@
 ---
 title: Poster Folder Explorer
 description: Explore the folder layout of a poster collection, including the shared overlay library and one poster folder's five files, and practice choosing the file to edit for a given symptom.
-image: /sims/poster-folder-explorer/poster-folder-explorer.png
+image: sims/poster-folder-explorer/poster-folder-explorer.png
 og:image: /sims/poster-folder-explorer/poster-folder-explorer.png
 twitter:image: /sims/poster-folder-explorer/poster-folder-explorer.png
 social:

@@ -2,7 +2,7 @@
 title: Icons Demo
 description: A MicroSim demonstrating clickable icons in the control region - Creative Commons license and fullscreen icons.
 quality_score: 90
-image: /microsims-old/icons/icons.png
+image: microsims-old/icons/icons.png
 og:image: /microsims-old/icons/icons.png
 twitter:image: /microsims-old/icons/icons.png
 social:

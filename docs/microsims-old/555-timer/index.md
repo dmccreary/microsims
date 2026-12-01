@@ -2,7 +2,7 @@
 title: 555 Timer
 description: An interactive MicroSim demonstrating the 555 timer IC in astable and monostable modes with accurate RC timing formulas.
 quality_score: 78
-image: /microsims-old/555-timer/555-timer.png
+image: microsims-old/555-timer/555-timer.png
 og:image: /microsims-old/555-timer/555-timer.png
 twitter:image: /microsims-old/555-timer/555-timer.png
 social:

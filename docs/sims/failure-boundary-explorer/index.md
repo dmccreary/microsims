@@ -1,7 +1,7 @@
 ---
 title: Failure Boundary Explorer
 description: Break one component of the full LRS at a time and see why only a failure before the durability boundary at Kafka can lose data, while every failure after it only degrades freshness or speed.
-image: /sims/failure-boundary-explorer/failure-boundary-explorer.png
+image: sims/failure-boundary-explorer/failure-boundary-explorer.png
 og:image: /sims/failure-boundary-explorer/failure-boundary-explorer.png
 twitter:image: /sims/failure-boundary-explorer/failure-boundary-explorer.png
 social:

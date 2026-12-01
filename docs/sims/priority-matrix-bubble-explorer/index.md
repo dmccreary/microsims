@@ -1,7 +1,7 @@
 ---
 title: Priority Matrix Bubble Explorer
 description: Compare eight candidate MicroSim types by impact, effort and count on a Chart.js bubble chart, move items across the quadrant midpoints, and see which quadrant each item occupies and why.
-image: /sims/priority-matrix-bubble-explorer/priority-matrix-bubble-explorer.png
+image: sims/priority-matrix-bubble-explorer/priority-matrix-bubble-explorer.png
 og:image: /sims/priority-matrix-bubble-explorer/priority-matrix-bubble-explorer.png
 twitter:image: /sims/priority-matrix-bubble-explorer/priority-matrix-bubble-explorer.png
 social:

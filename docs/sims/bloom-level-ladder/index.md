@@ -1,7 +1,7 @@
 ---
 title: Bloom Level Ladder
 description: A six-rung ladder of Bloom's 2001 levels; click a rung to see its eight verbs, an example outcome from the course description and an interaction pattern that suits it, or compare two levels' verbs side by side.
-image: /sims/bloom-level-ladder/bloom-level-ladder.png
+image: sims/bloom-level-ladder/bloom-level-ladder.png
 og:image: /sims/bloom-level-ladder/bloom-level-ladder.png
 twitter:image: /sims/bloom-level-ladder/bloom-level-ladder.png
 social:

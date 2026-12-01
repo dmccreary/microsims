@@ -1,7 +1,7 @@
 ---
 title: MicroSim Directory Explorer
 description: Explore the five files in a MicroSim directory (main.html, the sketch, index.md, metadata.json and the preview image) and practice choosing which file to edit for a given change.
-image: /sims/microsim-directory-explorer/microsim-directory-explorer.png
+image: sims/microsim-directory-explorer/microsim-directory-explorer.png
 og:image: /sims/microsim-directory-explorer/microsim-directory-explorer.png
 twitter:image: /sims/microsim-directory-explorer/microsim-directory-explorer.png
 social:

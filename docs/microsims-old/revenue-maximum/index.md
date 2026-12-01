@@ -2,7 +2,7 @@
 title: Revenue Maximum
 description: Drag the price along a demand curve and trace the revenue curve to find the price that brings in the most total revenue. A shaded rectangle shows that revenue is price times quantity.
 quality_score: 100
-image: /microsims-old/revenue-maximum/revenue-maximum.png
+image: microsims-old/revenue-maximum/revenue-maximum.png
 og:image: /microsims-old/revenue-maximum/revenue-maximum.png
 twitter:image: /microsims-old/revenue-maximum/revenue-maximum.png
 social:

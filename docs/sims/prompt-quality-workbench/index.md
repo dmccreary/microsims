@@ -1,7 +1,7 @@
 ---
 title: Prompt Quality Workbench
 description: Toggle the six clauses of a MicroSim generation prompt and see which decisions each omission hands to the model and which generation failure modes it makes more likely.
-image: /sims/prompt-quality-workbench/prompt-quality-workbench.png
+image: sims/prompt-quality-workbench/prompt-quality-workbench.png
 og:image: /sims/prompt-quality-workbench/prompt-quality-workbench.png
 twitter:image: /sims/prompt-quality-workbench/prompt-quality-workbench.png
 social:

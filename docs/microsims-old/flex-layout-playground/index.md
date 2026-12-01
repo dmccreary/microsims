@@ -1,7 +1,7 @@
 ---
 title: Flex Layout Playground
 description: An interactive MicroSim for experimenting with CSS flexbox properties and seeing immediate visual results to build intuition for layout vocabulary.
-image: /microsims-old/flex-layout-playground/flex-layout-playground.png
+image: microsims-old/flex-layout-playground/flex-layout-playground.png
 og:image: /microsims-old/flex-layout-playground/flex-layout-playground.png
 twitter:image: /microsims-old/flex-layout-playground/flex-layout-playground.png
 social:

@@ -2,7 +2,7 @@
 title: Kinetic Molecular Theory
 description: An interactive chemistry simulation demonstrating the relationship between molecular motion and temperature using Box2D physics to model gas particles in a container.
 quality_score: 70
-image: /microsims-old/chemistry/chemistry.png
+image: microsims-old/chemistry/chemistry.png
 og:image: /microsims-old/chemistry/chemistry.png
 twitter:image: /microsims-old/chemistry/chemistry.png
 social:

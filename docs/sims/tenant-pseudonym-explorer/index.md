@@ -1,7 +1,7 @@
 ---
 title: Tenant Isolation and Pseudonym Explorer
 description: Derive a learner's pseudonymous key in two school districts with per-district salts or one global salt, see whether an analytics reader can link the keys, and click each level of the tenancy tree to learn whether its boundary is hard or soft.
-image: /sims/tenant-pseudonym-explorer/tenant-pseudonym-explorer.png
+image: sims/tenant-pseudonym-explorer/tenant-pseudonym-explorer.png
 og:image: /sims/tenant-pseudonym-explorer/tenant-pseudonym-explorer.png
 twitter:image: /sims/tenant-pseudonym-explorer/tenant-pseudonym-explorer.png
 social:

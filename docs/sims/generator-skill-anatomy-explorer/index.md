@@ -1,7 +1,7 @@
 ---
 title: Generator Skill Anatomy Explorer
 description: An explorer that traces which parts of the microsim-generator skill an agent reads for a request — the SKILL.md routing table, one reference guide, one template folder and the utility scripts — while every other guide stays grey.
-image: /sims/generator-skill-anatomy-explorer/generator-skill-anatomy-explorer.png
+image: sims/generator-skill-anatomy-explorer/generator-skill-anatomy-explorer.png
 og:image: /sims/generator-skill-anatomy-explorer/generator-skill-anatomy-explorer.png
 twitter:image: /sims/generator-skill-anatomy-explorer/generator-skill-anatomy-explorer.png
 social:

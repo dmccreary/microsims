@@ -2,7 +2,7 @@
 title: Named Colors
 description: This MicroSim teaches us how to use a list of 140 named colors to change the fill color of a rectangle.
 quality_score: 42
-image: /microsims-old/named-colors/named-colors.png
+image: microsims-old/named-colors/named-colors.png
 og:image: /microsims-old/named-colors/named-colors.png
 twitter:image: /microsims-old/named-colors/named-colors.png
 social:

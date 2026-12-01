@@ -1,7 +1,7 @@
 ---
 title: Suppression Threshold Lab
 description: Predict which counts in a small mastery-band table must be hidden under a suppression threshold, see how a single hidden cell leaks through the row total by subtraction, and apply complementary suppression to close the leak.
-image: /sims/suppression-threshold-lab/suppression-threshold-lab.png
+image: sims/suppression-threshold-lab/suppression-threshold-lab.png
 og:image: /sims/suppression-threshold-lab/suppression-threshold-lab.png
 twitter:image: /sims/suppression-threshold-lab/suppression-threshold-lab.png
 social:

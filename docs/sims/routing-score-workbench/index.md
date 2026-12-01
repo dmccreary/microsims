@@ -1,7 +1,7 @@
 ---
 title: Routing Score Workbench
 description: A Chart.js workbench in which you score competing MicroSim types for ten objectives against the five-band routing rubric, resolve close scores with a clarifying question, and compare your scores with reference bands.
-image: /sims/routing-score-workbench/routing-score-workbench.png
+image: sims/routing-score-workbench/routing-score-workbench.png
 og:image: /sims/routing-score-workbench/routing-score-workbench.png
 twitter:image: /sims/routing-score-workbench/routing-score-workbench.png
 social:

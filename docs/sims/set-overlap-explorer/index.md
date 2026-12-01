@@ -1,7 +1,7 @@
 ---
 title: Set Overlap Explorer
 description: Classify example diagrams into the seven regions of a three-circle Venn diagram of ordered process, labeled relationships and feedback, the characteristics of flowcharts, concept maps and causal loop diagrams.
-image: /sims/set-overlap-explorer/set-overlap-explorer.png
+image: sims/set-overlap-explorer/set-overlap-explorer.png
 og:image: /sims/set-overlap-explorer/set-overlap-explorer.png
 twitter:image: /sims/set-overlap-explorer/set-overlap-explorer.png
 social:

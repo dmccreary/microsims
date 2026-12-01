@@ -2,7 +2,7 @@
 title: Projectile Motion
 description: A MicroSim demonstrating parabolic trajectories of projectiles with controls for launch angle and power.
 quality_score: 95
-image: /microsims-old/projectile-motion/projectile-motion.png
+image: microsims-old/projectile-motion/projectile-motion.png
 og:image: /microsims-old/projectile-motion/projectile-motion.png
 twitter:image: /microsims-old/projectile-motion/projectile-motion.png
 social:

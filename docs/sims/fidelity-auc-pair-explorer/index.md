@@ -1,7 +1,7 @@
 ---
 title: AUC Pair Explorer
 description: Connect the ROC curve to a live count of random pairs and explain AUC as the chance that a random successful learner outranks a random unsuccessful one.
-image: /sims/fidelity-auc-pair-explorer/fidelity-auc-pair-explorer.png
+image: sims/fidelity-auc-pair-explorer/fidelity-auc-pair-explorer.png
 og:image: /sims/fidelity-auc-pair-explorer/fidelity-auc-pair-explorer.png
 twitter:image: /sims/fidelity-auc-pair-explorer/fidelity-auc-pair-explorer.png
 social:

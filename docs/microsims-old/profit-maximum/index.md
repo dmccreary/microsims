@@ -1,7 +1,7 @@
 ---
 title: Profit Maximum
 description: An interactive MicroSim demonstrating why profit-maximizing price differs from revenue-maximizing price when production costs are considered.
-image: /microsims-old/profit-maximum/profit-maximum.png
+image: microsims-old/profit-maximum/profit-maximum.png
 og:image: /microsims-old/profit-maximum/profit-maximum.png
 quality_score: 95
 social:

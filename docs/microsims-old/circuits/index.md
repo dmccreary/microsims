@@ -2,7 +2,7 @@
 title: Battery Circuit
 description: An interactive MicroSim demonstrating battery circuit.
 quality_score: 42
-image: /microsims-old/circuits/circuits.png
+image: microsims-old/circuits/circuits.png
 og:image: /microsims-old/circuits/circuits.png
 twitter:image: /microsims-old/circuits/circuits.png
 social:

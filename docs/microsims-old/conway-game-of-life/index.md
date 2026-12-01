@@ -1,7 +1,7 @@
 ---
 title: Conway's Game of Life
 description: An interactive MicroSim demonstrating Conway's Game of Life cellular automata with blue cells on an aliceblue background.
-image: /microsims-old/conway-game-of-life/conway-game-of-life.png
+image: microsims-old/conway-game-of-life/conway-game-of-life.png
 og:image: /microsims-old/conway-game-of-life/conway-game-of-life.png
 twitter:image: /microsims-old/conway-game-of-life/conway-game-of-life.png
 social:

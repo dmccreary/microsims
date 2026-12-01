@@ -1,7 +1,7 @@
 ---
 title: Choose the Type Challenge
 description: A 19-card challenge in which you justify the MicroSim type for each learning objective by choosing a type and a reason, spot ambiguous objectives that need a clarifying question, and recognize when an existing MicroSim should be reused.
-image: /sims/choose-the-type-challenge/choose-the-type-challenge.png
+image: sims/choose-the-type-challenge/choose-the-type-challenge.png
 og:image: /sims/choose-the-type-challenge/choose-the-type-challenge.png
 twitter:image: /sims/choose-the-type-challenge/choose-the-type-challenge.png
 social:

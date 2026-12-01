@@ -1,7 +1,7 @@
 ---
 title: Sketch Lifecycle Explorer
 description: Step a p5.js sketch one draw() call at a time, watch setup() and draw() counters and the executing statement, and see why statement order inside draw() changes the canvas.
-image: /sims/p5-sketch-lifecycle-explorer/p5-sketch-lifecycle-explorer.png
+image: sims/p5-sketch-lifecycle-explorer/p5-sketch-lifecycle-explorer.png
 og:image: /sims/p5-sketch-lifecycle-explorer/p5-sketch-lifecycle-explorer.png
 twitter:image: /sims/p5-sketch-lifecycle-explorer/p5-sketch-lifecycle-explorer.png
 social:

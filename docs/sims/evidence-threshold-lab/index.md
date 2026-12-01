@@ -1,7 +1,7 @@
 ---
 title: Evidence Threshold Lab
 description: Move the hover, misclick and glance thresholds and watch a scripted 60-second learner session gain or lose statements, then justify a choice of thresholds by the noise it keeps and the attention it throws away.
-image: /sims/evidence-threshold-lab/evidence-threshold-lab.png
+image: sims/evidence-threshold-lab/evidence-threshold-lab.png
 og:image: /sims/evidence-threshold-lab/evidence-threshold-lab.png
 twitter:image: /sims/evidence-threshold-lab/evidence-threshold-lab.png
 social:

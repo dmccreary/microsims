@@ -1,7 +1,7 @@
 ---
 title: MicroSim Family Tree
 description: Explore how a learning object, an interactive simulation, a MicroSim and an instrumented MicroSim nest, then classify examples by the property each level adds.
-image: /sims/microsim-family-tree/microsim-family-tree.png
+image: sims/microsim-family-tree/microsim-family-tree.png
 og:image: /sims/microsim-family-tree/microsim-family-tree.png
 twitter:image: /sims/microsim-family-tree/microsim-family-tree.png
 social:

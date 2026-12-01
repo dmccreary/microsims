@@ -2,7 +2,7 @@
 title: Sine Wave
 description: An interactive MicroSim demonstrating sine wave.
 quality_score: 72
-image: /microsims-old/sine-wave/sine-wave.png
+image: microsims-old/sine-wave/sine-wave.png
 og:image: /microsims-old/sine-wave/sine-wave.png
 twitter:image: /microsims-old/sine-wave/sine-wave.png
 social:

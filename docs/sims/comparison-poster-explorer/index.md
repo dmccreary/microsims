@@ -1,7 +1,7 @@
 ---
 title: Comparison Poster Explorer
 description: Explore a three-column robot-kit comparison poster by hovering and clicking its percentage zones, then answer which-column quiz questions that each name one property true of exactly one kit.
-image: /sims/comparison-poster-explorer/comparison-poster-explorer.png
+image: sims/comparison-poster-explorer/comparison-poster-explorer.png
 og:image: /sims/comparison-poster-explorer/comparison-poster-explorer.png
 twitter:image: /sims/comparison-poster-explorer/comparison-poster-explorer.png
 social:

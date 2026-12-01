@@ -1,7 +1,7 @@
 ---
 title: Chart Type Chooser
 description: Choose bar, line or pie for a stated data question, check the choice against a fit rule, and compare the same data drawn in the two alternative chart types.
-image: /sims/chart-type-chooser/chart-type-chooser.png
+image: sims/chart-type-chooser/chart-type-chooser.png
 og:image: /sims/chart-type-chooser/chart-type-chooser.png
 twitter:image: /sims/chart-type-chooser/chart-type-chooser.png
 social:

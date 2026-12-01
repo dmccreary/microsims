@@ -1,7 +1,7 @@
 ---
 title: MicroSims Milestones Timeline
 description: A zoomable timeline of the milestones from the first MicroSims 1.0 commit in 2023 to the start of the MicroSims 2.0 rewrite in 2026, grouped by book, paper, tools and Anthropic announcements.
-image: /sims/microsims-milestones-timeline/microsims-milestones-timeline.png
+image: sims/microsims-milestones-timeline/microsims-milestones-timeline.png
 og:image: /sims/microsims-milestones-timeline/microsims-milestones-timeline.png
 twitter:image: /sims/microsims-milestones-timeline/microsims-milestones-timeline.png
 social:

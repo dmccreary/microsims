@@ -1,7 +1,7 @@
 ---
 title: p5.js Coordinate System
 description: An interactive visualization helping students understand that p5.js has (0,0) at the top-left corner with Y increasing downward.
-image: /microsims-old/p5-coordinate-system/p5-coordinate-system.png
+image: microsims-old/p5-coordinate-system/p5-coordinate-system.png
 og:image: /microsims-old/p5-coordinate-system/p5-coordinate-system.png
 twitter:image: /microsims-old/p5-coordinate-system/p5-coordinate-system.png
 social:

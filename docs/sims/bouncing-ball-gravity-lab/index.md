@@ -1,7 +1,7 @@
 ---
 title: Bouncing Ball Gravity Lab
 description: Predict, then test, how the gravity and bounciness sliders change a falling ball's motion and the height of its first bounce.
-image: /sims/bouncing-ball-gravity-lab/bouncing-ball-gravity-lab.png
+image: sims/bouncing-ball-gravity-lab/bouncing-ball-gravity-lab.png
 og:image: /sims/bouncing-ball-gravity-lab/bouncing-ball-gravity-lab.png
 twitter:image: /sims/bouncing-ball-gravity-lab/bouncing-ball-gravity-lab.png
 social:

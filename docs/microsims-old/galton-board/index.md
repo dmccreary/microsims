@@ -2,7 +2,7 @@
 title: Galton Board
 description: An interactive MicroSim demonstrating galton board.
 quality_score: 42
-image: /microsims-old/galton-board/galton-board.png
+image: microsims-old/galton-board/galton-board.png
 og:image: /microsims-old/galton-board/galton-board.png
 twitter:image: /microsims-old/galton-board/galton-board.png
 social:

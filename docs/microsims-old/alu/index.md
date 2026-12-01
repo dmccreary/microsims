@@ -2,7 +2,7 @@
 title: Arithmetic Logic Unit (ALU)
 description: Interactive simulation demonstrating how an ALU performs arithmetic and logical operations on binary data.
 quality_score: 95
-image: /microsims-old/alu/alu.png
+image: microsims-old/alu/alu.png
 og:image: /microsims-old/alu/alu.png
 twitter:image: /microsims-old/alu/alu.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Larson Scanner
 description: Interactive simulation of the iconic Larson Scanner effect - the sweeping red lights made famous by Cylon robots and KITT from Knight Rider.
-image: larson-scanner.png
+image: microsims-old/larson-scanner/larson-scanner.png
 quality_score: 100
 social:
     cards: false

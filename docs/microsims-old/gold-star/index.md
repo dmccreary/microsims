@@ -2,7 +2,7 @@
 title: Gold Star
 description: An interactive MicroSim demonstrating gold star.
 quality_score: 67
-image: /microsims-old/gold-star/gold-star.png
+image: microsims-old/gold-star/gold-star.png
 og:image: /microsims-old/gold-star/gold-star.png
 twitter:image: /microsims-old/gold-star/gold-star.png
 social:

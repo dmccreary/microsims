@@ -1,9 +1,9 @@
 ---
 title: Triangle Type Explorer
 description: An interactive MicroSim where students explore triangle classification by dragging vertices. Automatically classifies triangles by side length (Equilateral, Isosceles, Scalene) and angles (Acute, Right, Obtuse).
-image: /sims/triangle-type/triangle-type.png
-og:image: /sims/triangle-type/triangle-type.png
-twitter:image: /sims/triangle-type/triangle-type.png
+image: microsims-old/triangle-types/triangle-types.png
+og:image: microsims-old/triangle-types/triangle-types.png
+twitter:image: microsims-old/triangle-types/triangle-types.png
 social:
   cards: false
 ---

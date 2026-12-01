@@ -1,7 +1,7 @@
 ---
 title: Spinning 3D Shapes
 description: An interactive 3D MicroSim demonstrating p5.js WebGL capabilities with a rotating torus and orbiting shapes controlled by mouse movement.
-image: /microsims-old/spinning-3d-shapes/spinning-3d-shapes.png
+image: microsims-old/spinning-3d-shapes/spinning-3d-shapes.png
 og:image: /microsims-old/spinning-3d-shapes/spinning-3d-shapes.png
 twitter:image: /microsims-old/spinning-3d-shapes/spinning-3d-shapes.png
 social:

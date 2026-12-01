@@ -1,7 +1,7 @@
 ---
 title: Callout Overlay Anatomy Explorer
 description: See how each field of an overlay data file (x, y, label, hint, description) turns into a marker, a label, a quiz clue or an information box on a text-free cell illustration.
-image: /sims/callout-overlay-anatomy-explorer/callout-overlay-anatomy-explorer.png
+image: sims/callout-overlay-anatomy-explorer/callout-overlay-anatomy-explorer.png
 og:image: /sims/callout-overlay-anatomy-explorer/callout-overlay-anatomy-explorer.png
 twitter:image: /sims/callout-overlay-anatomy-explorer/callout-overlay-anatomy-explorer.png
 social:

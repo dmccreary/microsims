@@ -1,7 +1,7 @@
 ---
 title: Percentage Zone Calibrator
 description: Drag the corners of a zone over a placeholder poster and watch the pixel-to-percentage calculation for x1, y1, x2 and y2, then practice matching a target zone and predicting whether a click falls inside.
-image: /sims/percentage-zone-calibrator/percentage-zone-calibrator.png
+image: sims/percentage-zone-calibrator/percentage-zone-calibrator.png
 og:image: /sims/percentage-zone-calibrator/percentage-zone-calibrator.png
 twitter:image: /sims/percentage-zone-calibrator/percentage-zone-calibrator.png
 social:

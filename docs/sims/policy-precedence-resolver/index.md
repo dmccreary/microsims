@@ -1,7 +1,7 @@
 ---
 title: Policy Precedence Resolver
 description: Set the book config, page option, metadata.json and ?xapi= URL switch layers, predict the resolved compact and teaching values, then watch the runtime's five-layer precedence resolve them key by key.
-image: /sims/policy-precedence-resolver/policy-precedence-resolver.png
+image: sims/policy-precedence-resolver/policy-precedence-resolver.png
 og:image: /sims/policy-precedence-resolver/policy-precedence-resolver.png
 twitter:image: /sims/policy-precedence-resolver/policy-precedence-resolver.png
 social:

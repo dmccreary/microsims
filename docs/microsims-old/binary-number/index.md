@@ -2,7 +2,7 @@
 title: Binary Number
 description: An interactive MicroSim demonstrating binary number.
 quality_score: 52
-image: /microsims-old/binary-number/binary-number.png
+image: microsims-old/binary-number/binary-number.png
 og:image: /microsims-old/binary-number/binary-number.png
 twitter:image: /microsims-old/binary-number/binary-number.png
 social:

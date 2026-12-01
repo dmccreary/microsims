@@ -1,7 +1,7 @@
 ---
 title: Prompt Text Rule Checker
 description: Judge each line of a draft image prompt as safe for a callout overlay or likely to put text into the image, then read why and see a safe rewrite for every risky line.
-image: /sims/prompt-text-rule-checker/prompt-text-rule-checker.png
+image: sims/prompt-text-rule-checker/prompt-text-rule-checker.png
 og:image: /sims/prompt-text-rule-checker/prompt-text-rule-checker.png
 twitter:image: /sims/prompt-text-rule-checker/prompt-text-rule-checker.png
 social:

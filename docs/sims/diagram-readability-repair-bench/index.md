@@ -1,7 +1,7 @@
 ---
 title: Readability Repair Bench
 description: Critique a cluttered 20-step flowchart against seven diagram readability standards, name each flaw, and repair the diagram with five fixes applied in order of effect.
-image: /sims/diagram-readability-repair-bench/diagram-readability-repair-bench.png
+image: sims/diagram-readability-repair-bench/diagram-readability-repair-bench.png
 og:image: /sims/diagram-readability-repair-bench/diagram-readability-repair-bench.png
 twitter:image: /sims/diagram-readability-repair-bench/diagram-readability-repair-bench.png
 social:

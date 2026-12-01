@@ -1,7 +1,7 @@
 ---
 title: p5.js 2.x Migration Mapper
 description: Convert four short p5.js 1.x snippets to their 2.x form by flagging the v1-only call, choosing its replacement and checking the choice against the chapter's migration table.
-image: /sims/p5-2x-migration-mapper/p5-2x-migration-mapper.png
+image: sims/p5-2x-migration-mapper/p5-2x-migration-mapper.png
 og:image: /sims/p5-2x-migration-mapper/p5-2x-migration-mapper.png
 twitter:image: /sims/p5-2x-migration-mapper/p5-2x-migration-mapper.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Prediction Fairness Explorer
 description: Critique a mastery prediction by comparing its under- and over-estimation rates across three synthetic learner groups, see how a pooled average can hide a gap, and watch a suppression threshold hide a small group.
-image: /sims/prediction-fairness-explorer/prediction-fairness-explorer.png
+image: sims/prediction-fairness-explorer/prediction-fairness-explorer.png
 og:image: /sims/prediction-fairness-explorer/prediction-fairness-explorer.png
 twitter:image: /sims/prediction-fairness-explorer/prediction-fairness-explorer.png
 social:

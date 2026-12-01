@@ -1,7 +1,7 @@
 ---
 title: Two-Browser Convergence Lab
 description: Run the Chromebook and home-laptop scenario under a last-writer-wins merge and an append-only event-set merge, and identify which of the seven attempts each approach loses.
-image: /sims/two-browser-convergence-lab/two-browser-convergence-lab.png
+image: sims/two-browser-convergence-lab/two-browser-convergence-lab.png
 og:image: /sims/two-browser-convergence-lab/two-browser-convergence-lab.png
 twitter:image: /sims/two-browser-convergence-lab/two-browser-convergence-lab.png
 social:

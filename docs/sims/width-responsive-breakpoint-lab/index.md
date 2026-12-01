@@ -1,7 +1,7 @@
 ---
 title: Width-Responsive Breakpoint Lab
 description: Drag the edge of a simulated container around a miniature MicroSim and switch windowResized and slider resizing on and off to see how container width detection keeps the canvas and its controls usable.
-image: /sims/width-responsive-breakpoint-lab/width-responsive-breakpoint-lab.png
+image: sims/width-responsive-breakpoint-lab/width-responsive-breakpoint-lab.png
 og:image: /sims/width-responsive-breakpoint-lab/width-responsive-breakpoint-lab.png
 twitter:image: /sims/width-responsive-breakpoint-lab/width-responsive-breakpoint-lab.png
 social:

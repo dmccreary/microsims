@@ -1,7 +1,7 @@
 ---
 title: Accuracy Versus Base Rate Lab
 description: Change how common success is and how informative a synthetic model is, and judge whether its accuracy beats the always-predict-the-majority baseline or carries no evidence at all.
-image: /sims/fidelity-accuracy-base-rate-lab/fidelity-accuracy-base-rate-lab.png
+image: sims/fidelity-accuracy-base-rate-lab/fidelity-accuracy-base-rate-lab.png
 og:image: /sims/fidelity-accuracy-base-rate-lab/fidelity-accuracy-base-rate-lab.png
 twitter:image: /sims/fidelity-accuracy-base-rate-lab/fidelity-accuracy-base-rate-lab.png
 social:

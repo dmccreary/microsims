@@ -1,7 +1,7 @@
 ---
 title: Full or Lite Decision Explorer
 description: Describe a school by roster size, budget and requirements, see which of the Lite, single-server and Full LRS tiers each requirement rules out, and recommend the cheapest tier that still fits.
-image: /sims/full-or-lite-decision-explorer/full-or-lite-decision-explorer.png
+image: sims/full-or-lite-decision-explorer/full-or-lite-decision-explorer.png
 og:image: /sims/full-or-lite-decision-explorer/full-or-lite-decision-explorer.png
 twitter:image: /sims/full-or-lite-decision-explorer/full-or-lite-decision-explorer.png
 social:

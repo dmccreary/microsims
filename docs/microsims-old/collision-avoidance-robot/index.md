@@ -2,7 +2,7 @@
 title: Collision Avoidance Robot
 description: An interactive MicroSim demonstrating collision avoidance robot.
 quality_score: 37
-image: /microsims-old/collision-avoidance-robot/collision-avoidance-robot.png
+image: microsims-old/collision-avoidance-robot/collision-avoidance-robot.png
 og:image: /microsims-old/collision-avoidance-robot/collision-avoidance-robot.png
 twitter:image: /microsims-old/collision-avoidance-robot/collision-avoidance-robot.png
 social:

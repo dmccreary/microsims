@@ -1,7 +1,7 @@
 ---
 title: Contract Violation Finder
 description: Critique eight candidate xAPI statements against the nine rules of the MicroSim producer contract, flagging each violating field and justifying it by section number.
-image: /sims/contract-violation-finder/contract-violation-finder.png
+image: sims/contract-violation-finder/contract-violation-finder.png
 og:image: /sims/contract-violation-finder/contract-violation-finder.png
 twitter:image: /sims/contract-violation-finder/contract-violation-finder.png
 social:

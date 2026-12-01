@@ -1,7 +1,7 @@
 ---
 title: CSS Box Model
 description: An interactive MicroSim that helps learners understand how margin, border, padding, and content interact to determine element size and spacing in CSS.
-image: /microsims-old/css-box-model/css-box-model.png
+image: microsims-old/css-box-model/css-box-model.png
 og:image: /microsims-old/css-box-model/css-box-model.png
 twitter:image: /microsims-old/css-box-model/css-box-model.png
 social:

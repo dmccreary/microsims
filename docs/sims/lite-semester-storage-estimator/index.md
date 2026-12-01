@@ -1,7 +1,7 @@
 ---
 title: Semester Storage Estimator
 description: Calculate a semester's xAPI statement count and LRS-Lite storage footprint from daily activity assumptions, then judge the headroom left under the 10 MB budget in Summary and Full mode.
-image: /sims/lite-semester-storage-estimator/lite-semester-storage-estimator.png
+image: sims/lite-semester-storage-estimator/lite-semester-storage-estimator.png
 og:image: /sims/lite-semester-storage-estimator/lite-semester-storage-estimator.png
 twitter:image: /sims/lite-semester-storage-estimator/lite-semester-storage-estimator.png
 social:

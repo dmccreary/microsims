@@ -1,7 +1,7 @@
 ---
 title: Capacity and Cost Explorer
 description: Estimate daily statements and storage from the number of active students, then judge whether the full LRS's single-server tier or distributed tier fits, using the design's capacity assumptions and the draft hardware specification's cost ranges.
-image: /sims/capacity-cost-explorer/capacity-cost-explorer.png
+image: sims/capacity-cost-explorer/capacity-cost-explorer.png
 og:image: /sims/capacity-cost-explorer/capacity-cost-explorer.png
 twitter:image: /sims/capacity-cost-explorer/capacity-cost-explorer.png
 social:

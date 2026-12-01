@@ -1,7 +1,7 @@
 ---
 title: Review and Fix Cycle Simulator
 description: Judge candidate patches against the smallest patch rule and decide when the three-cycle limit requires stopping and reporting.
-image: /sims/review-fix-cycle-simulator/review-fix-cycle-simulator.png
+image: sims/review-fix-cycle-simulator/review-fix-cycle-simulator.png
 og:image: /sims/review-fix-cycle-simulator/review-fix-cycle-simulator.png
 twitter:image: /sims/review-fix-cycle-simulator/review-fix-cycle-simulator.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: AI Generation Pipeline
 description: A clickable flowchart that shows how an author's prompt, an AI agent, a skill, a large language model and automated checks work together to generate a MicroSim.
-image: /sims/ai-generation-pipeline/ai-generation-pipeline.png
+image: sims/ai-generation-pipeline/ai-generation-pipeline.png
 og:image: /sims/ai-generation-pipeline/ai-generation-pipeline.png
 twitter:image: /sims/ai-generation-pipeline/ai-generation-pipeline.png
 social:

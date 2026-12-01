@@ -2,7 +2,7 @@
 title: Curve Control PointerEvent
 description: An interactive MicroSim demonstrating curve control pointerevent.
 quality_score: 42
-image: /microsims-old/curve/curve.png
+image: microsims-old/curve/curve.png
 og:image: /microsims-old/curve/curve.png
 twitter:image: /microsims-old/curve/curve.png
 social:

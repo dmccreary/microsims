@@ -1,7 +1,7 @@
 ---
 title: Node and Edge Data Explorer
 description: Build a small concept map in vis-network by adding nodes, connecting them with labeled relationships and swapping edge directions, while a data panel shows the JSON behind each node and edge.
-image: /sims/node-edge-data-explorer/node-edge-data-explorer.png
+image: sims/node-edge-data-explorer/node-edge-data-explorer.png
 og:image: /sims/node-edge-data-explorer/node-edge-data-explorer.png
 twitter:image: /sims/node-edge-data-explorer/node-edge-data-explorer.png
 social:

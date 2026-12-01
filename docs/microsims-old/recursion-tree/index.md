@@ -2,7 +2,7 @@
 title: Recursion Tree
 description: An interactive MicroSim demonstrating recursion tree.
 quality_score: 67
-image: /microsims-old/recursion-tree/tree-v1.png
+image: microsims-old/recursion-tree/tree-v1.png
 og:image: /microsims-old/recursion-tree/tree-v1.png
 twitter:image: /microsims-old/recursion-tree/tree-v1.png
 social:

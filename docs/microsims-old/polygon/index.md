@@ -2,7 +2,7 @@
 title: Regular Polygons
 description: An interactive MicroSim demonstrating regular polygons.
 quality_score: 67
-image: /microsims-old/polygon/polygon.png
+image: microsims-old/polygon/polygon.png
 og:image: /microsims-old/polygon/polygon.png
 twitter:image: /microsims-old/polygon/polygon.png
 social:

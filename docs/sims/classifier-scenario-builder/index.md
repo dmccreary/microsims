@@ -1,7 +1,7 @@
 ---
 title: Classifier Scenario Builder
 description: Write a concept-classifier scenario with a correct answer, three distractors, a hint and an explanation, watch the learner's quiz card update as you type, check its quality, export it as data.json and play it.
-image: /sims/classifier-scenario-builder/classifier-scenario-builder.png
+image: sims/classifier-scenario-builder/classifier-scenario-builder.png
 og:image: /sims/classifier-scenario-builder/classifier-scenario-builder.png
 twitter:image: /sims/classifier-scenario-builder/classifier-scenario-builder.png
 social:

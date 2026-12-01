@@ -1,7 +1,7 @@
 ---
 title: Prerequisite Propagation Explorer
 description: Walk depends-on edges upstream through a seven-concept learning graph to tell a concept whose own evidence is weak from one whose weakness traces to an unmastered prerequisite.
-image: /sims/prerequisite-propagation-explorer/prerequisite-propagation-explorer.png
+image: sims/prerequisite-propagation-explorer/prerequisite-propagation-explorer.png
 og:image: /sims/prerequisite-propagation-explorer/prerequisite-propagation-explorer.png
 twitter:image: /sims/prerequisite-propagation-explorer/prerequisite-propagation-explorer.png
 social:

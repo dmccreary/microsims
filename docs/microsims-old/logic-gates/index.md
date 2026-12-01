@@ -2,7 +2,7 @@
 title: Logic Gates
 description: An interactive MicroSim demonstrating logic gates.
 quality_score: 37
-image: /microsims-old/logic-gates/logic-gates.png
+image: microsims-old/logic-gates/logic-gates.png
 og:image: /microsims-old/logic-gates/logic-gates.png
 twitter:image: /microsims-old/logic-gates/logic-gates.png
 social:

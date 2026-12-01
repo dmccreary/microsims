@@ -1,7 +1,7 @@
 ---
 title: Guarded Call Runtime Toggle
 description: Toggle the xAPI runtime on and off and switch between a guarded and an unguarded instrumentation call to see which one keeps a p5.js sketch running in the p5.js editor.
-image: /sims/guarded-call-runtime-toggle/guarded-call-runtime-toggle.png
+image: sims/guarded-call-runtime-toggle/guarded-call-runtime-toggle.png
 og:image: /sims/guarded-call-runtime-toggle/guarded-call-runtime-toggle.png
 twitter:image: /sims/guarded-call-runtime-toggle/guarded-call-runtime-toggle.png
 social:

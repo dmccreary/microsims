@@ -2,7 +2,7 @@
 title: Virus Spread Simulation
 description: An interactive network simulation demonstrating how viruses spread through a population with adjustable infection probability and network connections.
 quality_score: 75
-image: /microsims-old/virus/virus.png
+image: microsims-old/virus/virus.png
 og:image: /microsims-old/virus/virus.png
 twitter:image: /microsims-old/virus/virus.png
 social:

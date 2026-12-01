@@ -2,7 +2,7 @@
 title: Analog Circuits
 description: Interactive simulations of analog circuits with AC inputs and waveform visualization.
 quality_score: 47
-image: /microsims-old/analog-circuit/input-image.png
+image: microsims-old/analog-circuit/input-image.png
 og:image: /microsims-old/analog-circuit/input-image.png
 twitter:image: /microsims-old/analog-circuit/input-image.png
 social:

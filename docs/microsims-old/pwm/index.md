@@ -2,7 +2,7 @@
 title: Pulse-Width Modulation
 description: An interactive MicroSim demonstrating pulse-width modulation.
 quality_score: 47
-image: /microsims-old/pwm/pwm.png
+image: microsims-old/pwm/pwm.png
 og:image: /microsims-old/pwm/pwm.png
 twitter:image: /microsims-old/pwm/pwm.png
 social:

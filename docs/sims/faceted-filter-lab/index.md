@@ -1,7 +1,7 @@
 ---
 title: Faceted Filter Lab
 description: Narrow a 300-record sample of the MicroSim catalog with Subject, Framework and Bloom level facets, and predict how switching OR to AND within a facet changes the count.
-image: /sims/faceted-filter-lab/faceted-filter-lab.png
+image: sims/faceted-filter-lab/faceted-filter-lab.png
 og:image: /sims/faceted-filter-lab/faceted-filter-lab.png
 twitter:image: /sims/faceted-filter-lab/faceted-filter-lab.png
 social:

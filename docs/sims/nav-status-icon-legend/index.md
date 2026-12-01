@@ -1,7 +1,7 @@
 ---
 title: Nav Status Icon Legend
 description: Match each MicroSim nav status icon and color to its tooltip, its meaning and the batch lifecycle state that usually produces it, with a matching quiz and a dark-mode contrast check.
-image: /sims/nav-status-icon-legend/nav-status-icon-legend.png
+image: sims/nav-status-icon-legend/nav-status-icon-legend.png
 og:image: /sims/nav-status-icon-legend/nav-status-icon-legend.png
 twitter:image: /sims/nav-status-icon-legend/nav-status-icon-legend.png
 social:

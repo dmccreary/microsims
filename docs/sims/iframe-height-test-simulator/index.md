@@ -1,7 +1,7 @@
 ---
 title: Iframe Height Test Simulator
 description: Apply the control visibility and iframe height tests to a mock MicroSim and calculate the suggested iframe height from its content height.
-image: /sims/iframe-height-test-simulator/iframe-height-test-simulator.png
+image: sims/iframe-height-test-simulator/iframe-height-test-simulator.png
 og:image: /sims/iframe-height-test-simulator/iframe-height-test-simulator.png
 twitter:image: /sims/iframe-height-test-simulator/iframe-height-test-simulator.png
 social:

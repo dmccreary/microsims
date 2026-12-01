@@ -1,7 +1,7 @@
 ---
 title: Log and Graph Compression Lab
 description: Move the ingest rate and sync cadence to see how summary vertices keep graph writes near 2,500 per second while one vertex per statement would climb to 250,000, using the LRS design document's published estimates.
-image: /sims/log-graph-compression-lab/log-graph-compression-lab.png
+image: sims/log-graph-compression-lab/log-graph-compression-lab.png
 og:image: /sims/log-graph-compression-lab/log-graph-compression-lab.png
 twitter:image: /sims/log-graph-compression-lab/log-graph-compression-lab.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Height Resolution Order Tracer
 description: Examine a MicroSim folder, predict which of the four height sources the height sync tool will use, and trace the resolution order to the resulting iframe height.
-image: /sims/height-resolution-order-tracer/height-resolution-order-tracer.png
+image: sims/height-resolution-order-tracer/height-resolution-order-tracer.png
 og:image: /sims/height-resolution-order-tracer/height-resolution-order-tracer.png
 twitter:image: /sims/height-resolution-order-tracer/height-resolution-order-tracer.png
 social:

@@ -2,7 +2,7 @@
 title: Breath First Graph Search
 description: An interactive MicroSim demonstrating breath first graph search.
 quality_score: 37
-image: /microsims-old/bfs/bfs.png
+image: microsims-old/bfs/bfs.png
 og:image: /microsims-old/bfs/bfs.png
 twitter:image: /microsims-old/bfs/bfs.png
 social:

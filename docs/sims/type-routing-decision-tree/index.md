@@ -1,7 +1,7 @@
 ---
 title: Type Routing Decision Tree
 description: A clickable Mermaid decision tree of the generator skill's routing questions, asked in order until the first yes, with a practice mode that routes six objectives and compares your path with the tree's.
-image: /sims/type-routing-decision-tree/type-routing-decision-tree.png
+image: sims/type-routing-decision-tree/type-routing-decision-tree.png
 og:image: /sims/type-routing-decision-tree/type-routing-decision-tree.png
 twitter:image: /sims/type-routing-decision-tree/type-routing-decision-tree.png
 social:

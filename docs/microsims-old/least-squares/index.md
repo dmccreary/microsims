@@ -1,7 +1,7 @@
 ---
 title: Least Squares
 description: Move a slope slider and an intercept slider to fit a line to four data points. A colored square at each point shows the squared error, so the best line is the one with the smallest squares.
-image: /microsims-old/least-squares/least-squares.png
+image: microsims-old/least-squares/least-squares.png
 og:image: /microsims-old/least-squares/least-squares.png
 twitter:image: /microsims-old/least-squares/least-squares.png
 social:

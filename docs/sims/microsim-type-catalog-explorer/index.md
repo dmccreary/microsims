@@ -1,7 +1,7 @@
 ---
 title: MicroSim Type Catalog Explorer
 description: A vis-network explorer of the MicroSim Type Catalog's eight families and eighteen types, with hover-for-library, click-for-details and a Quiz me mode that matches example objectives to types.
-image: /sims/microsim-type-catalog-explorer/microsim-type-catalog-explorer.png
+image: sims/microsim-type-catalog-explorer/microsim-type-catalog-explorer.png
 og:image: /sims/microsim-type-catalog-explorer/microsim-type-catalog-explorer.png
 twitter:image: /sims/microsim-type-catalog-explorer/microsim-type-catalog-explorer.png
 social:

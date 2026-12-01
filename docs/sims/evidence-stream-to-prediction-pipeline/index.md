@@ -1,7 +1,7 @@
 ---
 title: From Interaction to Mastery Prediction
 description: Step an assessment answer and a slider drag through the six stages from a learner's action to a mastery prediction, and see which stage discards exposure evidence.
-image: /sims/evidence-stream-to-prediction-pipeline/evidence-stream-to-prediction-pipeline.png
+image: sims/evidence-stream-to-prediction-pipeline/evidence-stream-to-prediction-pipeline.png
 og:image: /sims/evidence-stream-to-prediction-pipeline/evidence-stream-to-prediction-pipeline.png
 twitter:image: /sims/evidence-stream-to-prediction-pipeline/evidence-stream-to-prediction-pipeline.png
 social:

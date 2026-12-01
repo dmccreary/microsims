@@ -1,7 +1,7 @@
 ---
 title: BKT Parameter Lab
 description: Set the four Bayesian knowledge tracing parameters and a sequence of correct and incorrect answers, watch the mastery estimate update after each answer, and find when it first reaches a mastery threshold.
-image: /sims/bkt-parameter-lab/bkt-parameter-lab.png
+image: sims/bkt-parameter-lab/bkt-parameter-lab.png
 og:image: /sims/bkt-parameter-lab/bkt-parameter-lab.png
 twitter:image: /sims/bkt-parameter-lab/bkt-parameter-lab.png
 social:

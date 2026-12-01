@@ -1,7 +1,7 @@
 ---
 title: Attempt Order Swap Lab
 description: Drag answer tiles into two different orders and compare the Bayesian knowledge tracing estimates they produce, against a success-count model that cannot tell the orders apart.
-image: /sims/attempt-order-swap-lab/attempt-order-swap-lab.png
+image: sims/attempt-order-swap-lab/attempt-order-swap-lab.png
 og:image: /sims/attempt-order-swap-lab/attempt-order-swap-lab.png
 twitter:image: /sims/attempt-order-swap-lab/attempt-order-swap-lab.png
 social:

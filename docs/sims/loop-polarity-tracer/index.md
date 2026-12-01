@@ -1,7 +1,7 @@
 ---
 title: Loop Polarity Tracer
 description: Trace the polarity links of two learner feedback loops one link at a time, count the negative links, and decide whether each loop is reinforcing or balancing.
-image: /sims/loop-polarity-tracer/loop-polarity-tracer.png
+image: sims/loop-polarity-tracer/loop-polarity-tracer.png
 og:image: /sims/loop-polarity-tracer/loop-polarity-tracer.png
 twitter:image: /sims/loop-polarity-tracer/loop-polarity-tracer.png
 social:

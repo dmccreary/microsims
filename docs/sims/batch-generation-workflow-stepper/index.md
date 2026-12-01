@@ -1,7 +1,7 @@
 ---
 title: Batch Generation Workflow Stepper
 description: A step-through of the eight steps of the MicroSim generator skill's batch workflow that shows each step's command, input, output and lifecycle state, and why a script, the agent or a human does it.
-image: /sims/batch-generation-workflow-stepper/batch-generation-workflow-stepper.png
+image: sims/batch-generation-workflow-stepper/batch-generation-workflow-stepper.png
 og:image: /sims/batch-generation-workflow-stepper/batch-generation-workflow-stepper.png
 twitter:image: /sims/batch-generation-workflow-stepper/batch-generation-workflow-stepper.png
 social:

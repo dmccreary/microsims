@@ -1,7 +1,7 @@
 ---
 title: Neural Network Structure
 description: An interactive MicroSim demonstrating neural network architecture and counting model parameters.
-image: neural-network.png
+image: microsims-old/neural-network/neural-network.png
 quality_score: 90
 social:
     cards: false

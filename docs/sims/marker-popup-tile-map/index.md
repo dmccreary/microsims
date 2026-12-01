@@ -1,7 +1,7 @@
 ---
 title: Marker, Popup and Tile Source Map
 description: A Leaflet map of seven Minneapolis museums and parks that separates the jobs of the marker, the popup and the tile source by letting learners change each one on its own.
-image: /sims/marker-popup-tile-map/marker-popup-tile-map.png
+image: sims/marker-popup-tile-map/marker-popup-tile-map.png
 og:image: /sims/marker-popup-tile-map/marker-popup-tile-map.png
 twitter:image: /sims/marker-popup-tile-map/marker-popup-tile-map.png
 social:

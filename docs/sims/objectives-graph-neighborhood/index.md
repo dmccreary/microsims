@@ -1,7 +1,7 @@
 ---
 title: Objectives Neighborhood of the Learning Graph
 description: Explore the 26 learning-objective concepts of this book's learning graph with their direct prerequisites and dependents, and test yourself on which concepts come before which.
-image: /sims/objectives-graph-neighborhood/objectives-graph-neighborhood.png
+image: sims/objectives-graph-neighborhood/objectives-graph-neighborhood.png
 og:image: /sims/objectives-graph-neighborhood/objectives-graph-neighborhood.png
 twitter:image: /sims/objectives-graph-neighborhood/objectives-graph-neighborhood.png
 social:

@@ -2,7 +2,7 @@
 title: MicroSim Uniqueness Interactive Venn Diagram
 description: An interactive three-circle Venn diagram demonstrating what makes MicroSims unique at the intersection of Simplicity, Accessibility, and AI Generation.
 quality_score: 85
-image: /microsims-old/microsim-uniqueness/microsim-uniqueness.png
+image: microsims-old/microsim-uniqueness/microsim-uniqueness.png
 og:image: /microsims-old/microsim-uniqueness/microsim-uniqueness.png
 twitter:image: /microsims-old/microsim-uniqueness/microsim-uniqueness.png
 social:

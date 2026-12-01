@@ -1,7 +1,7 @@
 ---
 title: Guess Resistance Lab
 description: Compare how easily a pure guesser succeeds on different probe designs by changing the number of options, the number of chained items and the retry policy, then simulate one guesser or a thousand.
-image: /sims/guess-resistance-lab/guess-resistance-lab.png
+image: sims/guess-resistance-lab/guess-resistance-lab.png
 og:image: /sims/guess-resistance-lab/guess-resistance-lab.png
 twitter:image: /sims/guess-resistance-lab/guess-resistance-lab.png
 social:

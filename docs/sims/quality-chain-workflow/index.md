@@ -1,7 +1,7 @@
 ---
 title: Quality Chain Workflow
 description: A clickable flowchart of the quality chain that explains each step, the condition on every arrow, and the path a MicroSim takes after failing the height test.
-image: /sims/quality-chain-workflow/quality-chain-workflow.png
+image: sims/quality-chain-workflow/quality-chain-workflow.png
 og:image: /sims/quality-chain-workflow/quality-chain-workflow.png
 twitter:image: /sims/quality-chain-workflow/quality-chain-workflow.png
 social:

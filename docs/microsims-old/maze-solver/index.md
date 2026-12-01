@@ -1,7 +1,7 @@
 ---
 title: Maze Solver
 description: Watch breadth-first search spread through a random maze one step at a time until it finds the shortest path from the start cell to the end cell.
-image: /microsims-old/maze-solver/maze-solver.png
+image: microsims-old/maze-solver/maze-solver.png
 og:image: /microsims-old/maze-solver/maze-solver.png
 twitter:image: /microsims-old/maze-solver/maze-solver.png
 social:

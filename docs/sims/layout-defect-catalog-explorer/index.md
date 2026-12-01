@@ -1,7 +1,7 @@
 ---
 title: Layout Defect Catalog Explorer
 description: Find eight seeded layout defects in a mock MicroSim and match each to its visual checklist item, likely cause and repair.
-image: /sims/layout-defect-catalog-explorer/layout-defect-catalog-explorer.png
+image: sims/layout-defect-catalog-explorer/layout-defect-catalog-explorer.png
 og:image: /sims/layout-defect-catalog-explorer/layout-defect-catalog-explorer.png
 twitter:image: /sims/layout-defect-catalog-explorer/layout-defect-catalog-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Roadmap Status Board
 description: Sort the MicroSims roadmap into built, designed and hoped-for items by opening fourteen near-term and long-term cards from Chapter 26 and reading each one's source, required test and main way it could fail.
-image: /sims/roadmap-status-board/roadmap-status-board.png
+image: sims/roadmap-status-board/roadmap-status-board.png
 og:image: /sims/roadmap-status-board/roadmap-status-board.png
 twitter:image: /sims/roadmap-status-board/roadmap-status-board.png
 social:

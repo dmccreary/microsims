@@ -1,7 +1,7 @@
 ---
 title: Timeline Item and Date Explorer
 description: Place fictional course-schedule events on a vis-timeline from the template's JSON event format, then see how the month off-by-one bug and group values change what is displayed.
-image: /sims/timeline-item-date-explorer/timeline-item-date-explorer.png
+image: sims/timeline-item-date-explorer/timeline-item-date-explorer.png
 og:image: /sims/timeline-item-date-explorer/timeline-item-date-explorer.png
 twitter:image: /sims/timeline-item-date-explorer/timeline-item-date-explorer.png
 social:

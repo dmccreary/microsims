@@ -1,7 +1,7 @@
 ---
 title: Claim Sorter
 description: Sort ten sentences about the xAPI stream and the Learning Record Store into measured, designed and hoped-for claims, and justify each by the evidence a measured claim would need.
-image: /sims/fidelity-claim-sorter/fidelity-claim-sorter.png
+image: sims/fidelity-claim-sorter/fidelity-claim-sorter.png
 og:image: /sims/fidelity-claim-sorter/fidelity-claim-sorter.png
 twitter:image: /sims/fidelity-claim-sorter/fidelity-claim-sorter.png
 social:

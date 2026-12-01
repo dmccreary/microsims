@@ -1,7 +1,7 @@
 ---
 title: Vector and Particle Lab
 description: Watch labeled position, velocity and gravity arrows drive a bouncing ball, drag a second ball into its path to separate collision detection from response, and switch to a fading particle fountain.
-image: /sims/p5-vector-particle-lab/p5-vector-particle-lab.png
+image: sims/p5-vector-particle-lab/p5-vector-particle-lab.png
 og:image: /sims/p5-vector-particle-lab/p5-vector-particle-lab.png
 twitter:image: /sims/p5-vector-particle-lab/p5-vector-particle-lab.png
 social:

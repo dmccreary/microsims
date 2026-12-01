@@ -1,7 +1,7 @@
 ---
 title: Gateway Request Simulator
 description: Build a batch of xAPI statements, set the token and broker, predict whether the ingestion gateway accepts or rejects it, and watch the five request steps return 200, 400 with every violation, 401 or 503 with Retry-After.
-image: /sims/gateway-request-simulator/gateway-request-simulator.png
+image: sims/gateway-request-simulator/gateway-request-simulator.png
 og:image: /sims/gateway-request-simulator/gateway-request-simulator.png
 twitter:image: /sims/gateway-request-simulator/gateway-request-simulator.png
 social:

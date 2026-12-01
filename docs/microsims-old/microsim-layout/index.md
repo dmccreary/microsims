@@ -1,7 +1,7 @@
 ---
 title: MicroSim Layout Architecture
 description: An interactive diagram showing the standard two-region MicroSim architecture with labeled dimensions for the Drawing Region and Control Region.
-image: /microsims-old/microsim-layout/microsim-layout.png
+image: microsims-old/microsim-layout/microsim-layout.png
 og:image: /microsims-old/microsim-layout/microsim-layout.png
 twitter:image: /microsims-old/microsim-layout/microsim-layout.png
 social:

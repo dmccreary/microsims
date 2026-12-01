@@ -2,7 +2,7 @@
 title: String Harmonics
 description: An interactive MicroSim demonstrating string harmonics.
 quality_score: 42
-image: /microsims-old/string-harmonics/string-harmonics.png
+image: microsims-old/string-harmonics/string-harmonics.png
 og:image: /microsims-old/string-harmonics/string-harmonics.png
 twitter:image: /microsims-old/string-harmonics/string-harmonics.png
 social:

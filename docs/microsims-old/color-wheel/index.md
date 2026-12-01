@@ -1,7 +1,7 @@
 ---
 title: Color Wheel Harmonies
 description: An interactive MicroSim for exploring color relationships including complementary, analogous, triadic, and split-complementary color harmonies.
-image: /microsims-old/color-wheel/color-wheel.png
+image: microsims-old/color-wheel/color-wheel.png
 og:image: /microsims-old/color-wheel/color-wheel.png
 twitter:image: /microsims-old/color-wheel/color-wheel.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Metadata Section Explorer
 description: Expand the sections of the H-Bridge metadata.json as a network, classify each field under dublinCore, search, educational, technical or userInterface, and tell required fields from optional ones.
-image: /sims/metadata-section-explorer/metadata-section-explorer.png
+image: sims/metadata-section-explorer/metadata-section-explorer.png
 og:image: /sims/metadata-section-explorer/metadata-section-explorer.png
 twitter:image: /sims/metadata-section-explorer/metadata-section-explorer.png
 social:

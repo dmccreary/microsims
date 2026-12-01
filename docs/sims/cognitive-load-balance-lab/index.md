@@ -1,7 +1,7 @@
 ---
 title: Cognitive Load Balance Lab
 description: Toggle features on a mock bouncing-ball MicroSim and watch a qualitative gauge split the load into intrinsic, extraneous and germane parts against a comfortable-capacity line.
-image: /sims/cognitive-load-balance-lab/cognitive-load-balance-lab.png
+image: sims/cognitive-load-balance-lab/cognitive-load-balance-lab.png
 og:image: /sims/cognitive-load-balance-lab/cognitive-load-balance-lab.png
 twitter:image: /sims/cognitive-load-balance-lab/cognitive-load-balance-lab.png
 social:

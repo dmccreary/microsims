@@ -1,7 +1,7 @@
 ---
 title: Specification Block Anatomy Explorer
 description: An explorer that breaks a MicroSim specification block into its eight fields, runs a simulated extraction that marks missing fields in red, and asks you to trace a generated defect back to the field that caused it.
-image: /sims/spec-block-anatomy-explorer/spec-block-anatomy-explorer.png
+image: sims/spec-block-anatomy-explorer/spec-block-anatomy-explorer.png
 og:image: /sims/spec-block-anatomy-explorer/spec-block-anatomy-explorer.png
 twitter:image: /sims/spec-block-anatomy-explorer/spec-block-anatomy-explorer.png
 social:

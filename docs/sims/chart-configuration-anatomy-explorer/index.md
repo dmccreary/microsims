@@ -1,7 +1,7 @@
 ---
 title: Chart Configuration Anatomy Explorer
 description: Edit a live Chart.js configuration shown as color-coded type, data and options blocks, and see which block controls each visible feature of the chart.
-image: /sims/chart-configuration-anatomy-explorer/chart-configuration-anatomy-explorer.png
+image: sims/chart-configuration-anatomy-explorer/chart-configuration-anatomy-explorer.png
 og:image: /sims/chart-configuration-anatomy-explorer/chart-configuration-anatomy-explorer.png
 twitter:image: /sims/chart-configuration-anatomy-explorer/chart-configuration-anatomy-explorer.png
 social:

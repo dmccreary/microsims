@@ -2,7 +2,7 @@
 title: Color Names
 description: This MicroSim teaches us the names of the colors and how to see their RGB values.
 quality_score: 47
-image: /microsims-old/color-names/color-names.png
+image: microsims-old/color-names/color-names.png
 og:image: /microsims-old/color-names/color-names.png
 twitter:image: /microsims-old/color-names/color-names.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Choropleth Threshold Lab
 description: Move four color thresholds on a US choropleth of placeholder values and judge whether each setting reveals or hides a south-north gradient and a Great Lakes cluster.
-image: /sims/choropleth-threshold-lab/choropleth-threshold-lab.png
+image: sims/choropleth-threshold-lab/choropleth-threshold-lab.png
 og:image: /sims/choropleth-threshold-lab/choropleth-threshold-lab.png
 twitter:image: /sims/choropleth-threshold-lab/choropleth-threshold-lab.png
 social:

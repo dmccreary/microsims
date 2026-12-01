@@ -1,7 +1,7 @@
 ---
 title: Objective Rewriter Workbench
 description: Repair eight weak learning objectives by filling the actor, action, concept, and condition-and-standard slots, choosing an observable verb and a learning-graph concept, then compare your repair with a model.
-image: /sims/objective-rewriter-workbench/objective-rewriter-workbench.png
+image: sims/objective-rewriter-workbench/objective-rewriter-workbench.png
 og:image: /sims/objective-rewriter-workbench/objective-rewriter-workbench.png
 twitter:image: /sims/objective-rewriter-workbench/objective-rewriter-workbench.png
 social:

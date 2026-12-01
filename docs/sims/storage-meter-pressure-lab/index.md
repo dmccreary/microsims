@@ -1,7 +1,7 @@
 ---
 title: Storage Meter Pressure Lab
 description: Set the size, backup age and unsynced age of an LRS-Lite browser database, predict which pressure level (Normal, Offer, Reclaim or Protect) the storage meter triggers, then see which slices the library discards first.
-image: /sims/storage-meter-pressure-lab/storage-meter-pressure-lab.png
+image: sims/storage-meter-pressure-lab/storage-meter-pressure-lab.png
 og:image: /sims/storage-meter-pressure-lab/storage-meter-pressure-lab.png
 twitter:image: /sims/storage-meter-pressure-lab/storage-meter-pressure-lab.png
 social:

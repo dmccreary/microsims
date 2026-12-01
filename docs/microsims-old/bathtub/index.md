@@ -1,7 +1,7 @@
 ---
 title: Bathtub MicroSim
 description: A stock and flow MicroSim in which a source fills a bathtub, a drain empties it, and a chart plots the water height over time. A checkbox switches between a constant drain and a drain that runs faster when the tub is fuller.
-image: /microsims-old/bathtub/bathtub.png
+image: microsims-old/bathtub/bathtub.png
 og:image: /microsims-old/bathtub/bathtub.png
 twitter:image: /microsims-old/bathtub/bathtub.png
 social:

@@ -2,7 +2,7 @@
 title: Analog Clock
 description: An interactive MicroSim demonstrating analog clock.
 quality_score: 37
-image: /microsims-old/analog-clock/analog-clock.png
+image: microsims-old/analog-clock/analog-clock.png
 og:image: /microsims-old/analog-clock/analog-clock.png
 twitter:image: /microsims-old/analog-clock/analog-clock.png
 social:

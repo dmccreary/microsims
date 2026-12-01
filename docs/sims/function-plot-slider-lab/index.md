@@ -1,7 +1,7 @@
 ---
 title: Function Plot Slider Lab
 description: Move a marker along sin(x), cos(x), x squared or a Gaussian curve with a slider, read x and f(x), and mark every x where the curve reaches a target output.
-image: /sims/function-plot-slider-lab/function-plot-slider-lab.png
+image: sims/function-plot-slider-lab/function-plot-slider-lab.png
 og:image: /sims/function-plot-slider-lab/function-plot-slider-lab.png
 twitter:image: /sims/function-plot-slider-lab/function-plot-slider-lab.png
 social:

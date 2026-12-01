@@ -1,7 +1,7 @@
 ---
 title: Prediction Trust Ladder
 description: Judge how far a mastery-prediction claim can be trusted by placing it on a five-rung ladder of evidence, from hoped for to replicated and audited, and read what each rung requires.
-image: /sims/prediction-trust-ladder/prediction-trust-ladder.png
+image: sims/prediction-trust-ladder/prediction-trust-ladder.png
 og:image: /sims/prediction-trust-ladder/prediction-trust-ladder.png
 twitter:image: /sims/prediction-trust-ladder/prediction-trust-ladder.png
 social:

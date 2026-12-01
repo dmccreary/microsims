@@ -2,7 +2,7 @@
 title: OODA Loop
 description: An interactive simulation of the OODA Loop (Observe, Orient, Decide, Act) decision-making cycle, demonstrating how speed through the loop provides competitive advantage.
 quality_score: 95
-image: /microsims-old/ooda/ooda.png
+image: microsims-old/ooda/ooda.png
 og:image: /microsims-old/ooda/ooda.png
 twitter:image: /microsims-old/ooda/ooda.png
 social:

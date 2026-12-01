@@ -1,7 +1,7 @@
 ---
 title: PRIMM Semantic Wave Explorer
 description: Relate each PRIMM stage (Predict, Run, Investigate, Modify, Make) to a point on a semantic wave between concrete and abstract, then place bouncing-ball lesson activities on the stage where each belongs.
-image: /sims/primm-semantic-wave-explorer/primm-semantic-wave-explorer.png
+image: sims/primm-semantic-wave-explorer/primm-semantic-wave-explorer.png
 og:image: /sims/primm-semantic-wave-explorer/primm-semantic-wave-explorer.png
 twitter:image: /sims/primm-semantic-wave-explorer/primm-semantic-wave-explorer.png
 social:

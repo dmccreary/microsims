@@ -1,7 +1,7 @@
 ---
 title: Portfolio Milestone Planner
 description: Design a week-by-week schedule for a capstone MicroSim portfolio by changing the number of MicroSims, test participants and weeks available, and see which milestone gates the schedule puts at risk.
-image: /sims/portfolio-milestone-planner/portfolio-milestone-planner.png
+image: sims/portfolio-milestone-planner/portfolio-milestone-planner.png
 og:image: /sims/portfolio-milestone-planner/portfolio-milestone-planner.png
 twitter:image: /sims/portfolio-milestone-planner/portfolio-milestone-planner.png
 social:

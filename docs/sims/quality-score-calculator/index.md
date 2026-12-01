@@ -1,7 +1,7 @@
 ---
 title: Quality Score Calculator
 description: Tick the rubric checks a MicroSim satisfies to calculate its 100-point quality score and grade, and find the cheapest change that reaches the 85 threshold.
-image: /sims/quality-score-calculator/quality-score-calculator.png
+image: sims/quality-score-calculator/quality-score-calculator.png
 og:image: /sims/quality-score-calculator/quality-score-calculator.png
 twitter:image: /sims/quality-score-calculator/quality-score-calculator.png
 social:

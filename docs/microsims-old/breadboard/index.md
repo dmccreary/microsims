@@ -2,7 +2,7 @@
 title: MicroSim Template
 description: This MicroSim teaches us how to simulate an LED circuit with a button on a breadboard.
 quality_score: 57
-image: /microsims-old/breadboard/breadboard-horiz.png
+image: microsims-old/breadboard/breadboard-horiz.png
 og:image: /microsims-old/breadboard/breadboard-horiz.png
 twitter:image: /microsims-old/breadboard/breadboard-horiz.png
 social:

@@ -2,7 +2,7 @@
 title: Bouncing Ball
 description: A MicroSim of a ball bouncing within the drawing region with a control for changing the speed.
 quality_score: 95
-image: /microsims-old/bouncing-ball/bouncing-ball.png
+image: microsims-old/bouncing-ball/bouncing-ball.png
 og:image: /microsims-old/bouncing-ball/bouncing-ball.png
 twitter:image: /microsims-old/bouncing-ball/bouncing-ball.png
 social:

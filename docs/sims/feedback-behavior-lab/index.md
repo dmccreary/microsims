@@ -1,7 +1,7 @@
 ---
 title: Reinforcing and Balancing Behavior Lab
 description: Compare how a reinforcing loop and a balancing loop behave over time by changing the loop rate, the goal and the start value and predicting how each curve will respond.
-image: /sims/feedback-behavior-lab/feedback-behavior-lab.png
+image: sims/feedback-behavior-lab/feedback-behavior-lab.png
 og:image: /sims/feedback-behavior-lab/feedback-behavior-lab.png
 twitter:image: /sims/feedback-behavior-lab/feedback-behavior-lab.png
 social:

@@ -2,7 +2,7 @@
 title: Rotating Gears
 description: An interactive MicroSim demonstrating rotating gears.
 quality_score: 47
-image: /microsims-old/rotating-gears/rotating-gears.png
+image: microsims-old/rotating-gears/rotating-gears.png
 og:image: /microsims-old/rotating-gears/rotating-gears.png
 twitter:image: /microsims-old/rotating-gears/rotating-gears.png
 social:

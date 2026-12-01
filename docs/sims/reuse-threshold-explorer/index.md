@@ -1,7 +1,7 @@
 ---
 title: Reuse Threshold Explorer
 description: Move the reuse and template thresholds of the find-similar-templates reuse check and judge where they should sit, using only the score ranges the tool's author reported.
-image: /sims/reuse-threshold-explorer/reuse-threshold-explorer.png
+image: sims/reuse-threshold-explorer/reuse-threshold-explorer.png
 og:image: /sims/reuse-threshold-explorer/reuse-threshold-explorer.png
 twitter:image: /sims/reuse-threshold-explorer/reuse-threshold-explorer.png
 social:

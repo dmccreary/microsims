@@ -2,7 +2,7 @@
 title: "H-Bridge Circuit"
 description: "Click the four knife switches of an H-bridge, or press Forward, Stop, or Reverse, and watch green or purple current flow spin the motor. A short circuit flashes the wires red."
 quality_score: 95
-image: /microsims-old/h-bridge/h-bridge.png
+image: microsims-old/h-bridge/h-bridge.png
 og:image: /microsims-old/h-bridge/h-bridge.png
 twitter:image: /microsims-old/h-bridge/h-bridge.png
 social:

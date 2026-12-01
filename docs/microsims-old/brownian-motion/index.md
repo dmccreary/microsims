@@ -2,7 +2,7 @@
 title: Brownian Motion
 description: A MicroSim demonstrating gas molecules bouncing in a chamber with controls for temperature, molecule count, and chamber size.
 quality_score: 95
-image: /microsims-old/brownian-motion/brownian-motion.png
+image: microsims-old/brownian-motion/brownian-motion.png
 og:image: /microsims-old/brownian-motion/brownian-motion.png
 twitter:image: /microsims-old/brownian-motion/brownian-motion.png
 social:

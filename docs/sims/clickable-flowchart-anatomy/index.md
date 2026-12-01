@@ -1,7 +1,7 @@
 ---
 title: Clickable Flowchart Anatomy
 description: Inspect a working Mermaid flowchart to tell apart its node shapes, edges, branch labels and style classes, and see the real parse error when a label loses its quotes.
-image: /sims/clickable-flowchart-anatomy/clickable-flowchart-anatomy.png
+image: sims/clickable-flowchart-anatomy/clickable-flowchart-anatomy.png
 og:image: /sims/clickable-flowchart-anatomy/clickable-flowchart-anatomy.png
 twitter:image: /sims/clickable-flowchart-anatomy/clickable-flowchart-anatomy.png
 social:

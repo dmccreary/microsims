@@ -1,7 +1,7 @@
 ---
 title: Flowing Current and Idle Pause
 description: Design a flowing-current animation around a battery-and-lamp loop by choosing dot spacing, flow speed and direction, and decide whether pause-when-idle should be on by watching a live animation step counter.
-image: /sims/p5-flowing-current-idle-pause/p5-flowing-current-idle-pause.png
+image: sims/p5-flowing-current-idle-pause/p5-flowing-current-idle-pause.png
 og:image: /sims/p5-flowing-current-idle-pause/p5-flowing-current-idle-pause.png
 twitter:image: /sims/p5-flowing-current-idle-pause/p5-flowing-current-idle-pause.png
 social:

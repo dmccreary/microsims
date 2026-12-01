@@ -1,7 +1,7 @@
 ---
 title: Star Rating Comparison Table
 description: Judge which of five MicroSim libraries best fits a stated need by weighting two star-rated criteria, sorting by weighted score, and reading badges and row tooltips.
-image: /sims/star-rating-comparison-table/star-rating-comparison-table.png
+image: sims/star-rating-comparison-table/star-rating-comparison-table.png
 og:image: /sims/star-rating-comparison-table/star-rating-comparison-table.png
 twitter:image: /sims/star-rating-comparison-table/star-rating-comparison-table.png
 social:

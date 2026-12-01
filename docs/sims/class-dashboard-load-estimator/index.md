@@ -1,7 +1,7 @@
 ---
 title: Class Dashboard Load Estimator
 description: Calculate how much a teacher's browser must download to build an LRS-Lite class dashboard, estimate the load-time band, and decide when the design's rollup function is needed.
-image: /sims/class-dashboard-load-estimator/class-dashboard-load-estimator.png
+image: sims/class-dashboard-load-estimator/class-dashboard-load-estimator.png
 og:image: /sims/class-dashboard-load-estimator/class-dashboard-load-estimator.png
 twitter:image: /sims/class-dashboard-load-estimator/class-dashboard-load-estimator.png
 social:

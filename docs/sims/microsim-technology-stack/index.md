@@ -1,7 +1,7 @@
 ---
 title: MicroSim Technology Stack
 description: Click each layer of a running MicroSim (iframe, HTML5, CSS, JavaScript, a JavaScript library and a CDN) to see its role and code, then break it to see what the learner would get without it.
-image: /sims/microsim-technology-stack/microsim-technology-stack.png
+image: sims/microsim-technology-stack/microsim-technology-stack.png
 og:image: /sims/microsim-technology-stack/microsim-technology-stack.png
 twitter:image: /sims/microsim-technology-stack/microsim-technology-stack.png
 social:

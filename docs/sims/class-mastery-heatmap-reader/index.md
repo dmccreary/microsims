@@ -1,7 +1,7 @@
 ---
 title: Class Mastery Heatmap Reader
 description: Read a synthetic class mastery heatmap to tell a concept the whole class struggles with (a dark column) from a student who struggles broadly (a dark row), and reweight the at-risk roster's three signals to see how the ranking changes.
-image: /sims/class-mastery-heatmap-reader/class-mastery-heatmap-reader.png
+image: sims/class-mastery-heatmap-reader/class-mastery-heatmap-reader.png
 og:image: /sims/class-mastery-heatmap-reader/class-mastery-heatmap-reader.png
 twitter:image: /sims/class-mastery-heatmap-reader/class-mastery-heatmap-reader.png
 social:

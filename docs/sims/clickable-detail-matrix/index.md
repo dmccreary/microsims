@@ -1,7 +1,7 @@
 ---
 title: Clickable Detail Matrix
 description: Differentiate four invented learning theories across four dimensions by reading each cell's summary, predicting its emphasis, and opening a slide-in panel with its explanation and example.
-image: /sims/clickable-detail-matrix/clickable-detail-matrix.png
+image: sims/clickable-detail-matrix/clickable-detail-matrix.png
 og:image: /sims/clickable-detail-matrix/clickable-detail-matrix.png
 twitter:image: /sims/clickable-detail-matrix/clickable-detail-matrix.png
 social:

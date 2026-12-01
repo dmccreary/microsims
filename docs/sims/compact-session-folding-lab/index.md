@@ -1,7 +1,7 @@
 ---
 title: Compact Session Folding Lab
 description: Drive a small practice MicroSim and watch the same interactions arrive as separate statements in Full mode but fold into one session summary in Compact mode, while checked answers pass through unfolded.
-image: /sims/compact-session-folding-lab/compact-session-folding-lab.png
+image: sims/compact-session-folding-lab/compact-session-folding-lab.png
 og:image: /sims/compact-session-folding-lab/compact-session-folding-lab.png
 twitter:image: /sims/compact-session-folding-lab/compact-session-folding-lab.png
 social:

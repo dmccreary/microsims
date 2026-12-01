@@ -1,7 +1,7 @@
 ---
 title: Full LRS Architecture Explorer
 description: Explore the full Learning Record Store's five planes and twelve nodes, see which components are built, partly built or only designed, and quiz yourself by dragging each component into its plane.
-image: /sims/lrs-architecture-explorer/lrs-architecture-explorer.png
+image: sims/lrs-architecture-explorer/lrs-architecture-explorer.png
 og:image: /sims/lrs-architecture-explorer/lrs-architecture-explorer.png
 twitter:image: /sims/lrs-architecture-explorer/lrs-architecture-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Canvas Height Calculator
 description: Set a MicroSim's drawHeight, controlHeight and graphHeight, calculate CANVAS_HEIGHT and the iframe height, and see exactly how many pixels of controls a short iframe hides.
-image: /sims/canvas-height-calculator/canvas-height-calculator.png
+image: sims/canvas-height-calculator/canvas-height-calculator.png
 og:image: /sims/canvas-height-calculator/canvas-height-calculator.png
 twitter:image: /sims/canvas-height-calculator/canvas-height-calculator.png
 social:

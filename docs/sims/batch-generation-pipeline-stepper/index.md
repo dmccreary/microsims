@@ -1,7 +1,7 @@
 ---
 title: Batch Generation Pipeline Stepper
 description: Step through the eight steps of a MicroSim batch run to tell the Python-script steps from the one AI-agent step and trace the files each step reads and writes.
-image: /sims/batch-generation-pipeline-stepper/batch-generation-pipeline-stepper.png
+image: sims/batch-generation-pipeline-stepper/batch-generation-pipeline-stepper.png
 og:image: /sims/batch-generation-pipeline-stepper/batch-generation-pipeline-stepper.png
 twitter:image: /sims/batch-generation-pipeline-stepper/batch-generation-pipeline-stepper.png
 social:

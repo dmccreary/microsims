@@ -1,9 +1,11 @@
 ---
 title: AI Benchmarks Timeline
 description: Interactive timeline visualization showing the evolution of AI benchmarks from early question answering tests to specialized evaluations for coding, math, medical diagnosis, and legal reasoning.
-image: /microsims-old/ai-benchmarks-timeline/ai-benchmarks-timeline.png
-og:image: /microsims-old/ai-benchmarks-timeline/ai-benchmarks-timeline.png
+image: microsims-old/ai-benchmarks-timeline/ai-benchmarks-timeline.png
+og:image: microsims-old/ai-benchmarks-timeline/ai-benchmarks-timeline.png
 quality_score: 90
+social:
+  cards: false
 hide:
   - toc
 ---

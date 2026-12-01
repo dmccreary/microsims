@@ -1,7 +1,7 @@
 ---
 title: Bloom-to-Pattern Matrix
 description: A clickable matrix of the six Bloom levels showing which MicroSim interaction patterns suit each level, which undermine it and why, with a Mismatch detective mode for practice.
-image: /sims/bloom-to-pattern-matrix/bloom-to-pattern-matrix.png
+image: sims/bloom-to-pattern-matrix/bloom-to-pattern-matrix.png
 og:image: /sims/bloom-to-pattern-matrix/bloom-to-pattern-matrix.png
 twitter:image: /sims/bloom-to-pattern-matrix/bloom-to-pattern-matrix.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Audit Baseline Explorer
 description: Explore the 2026-09-30 audit of 116 MicroSims by grade and find which rubric issues most often hold MicroSims below the grade A bar.
-image: /sims/audit-baseline-explorer/audit-baseline-explorer.png
+image: sims/audit-baseline-explorer/audit-baseline-explorer.png
 og:image: /sims/audit-baseline-explorer/audit-baseline-explorer.png
 twitter:image: /sims/audit-baseline-explorer/audit-baseline-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Generation Failure Mode Triage
 description: Diagnose eight defective AI-generated MicroSims by matching each symptom and simulated console message to one of six generation failure modes, its cause and its first repair.
-image: /sims/generation-failure-mode-triage/generation-failure-mode-triage.png
+image: sims/generation-failure-mode-triage/generation-failure-mode-triage.png
 og:image: /sims/generation-failure-mode-triage/generation-failure-mode-triage.png
 twitter:image: /sims/generation-failure-mode-triage/generation-failure-mode-triage.png
 social:

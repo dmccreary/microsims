@@ -1,7 +1,7 @@
 ---
 title: Bloom Objective Sorter
 description: Sort 24 real learning outcomes from this course's description into the six Bloom levels with the three-step classification procedure, and defend ambiguous placements with a written reason.
-image: /sims/bloom-objective-sorter/bloom-objective-sorter.png
+image: sims/bloom-objective-sorter/bloom-objective-sorter.png
 og:image: /sims/bloom-objective-sorter/bloom-objective-sorter.png
 twitter:image: /sims/bloom-objective-sorter/bloom-objective-sorter.png
 social:

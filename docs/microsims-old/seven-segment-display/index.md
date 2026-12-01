@@ -1,7 +1,7 @@
 ---
 title: 7-Segment Display
 description: An interactive MicroSim demonstrating how 7-segment displays work to show digits 0-9 using colored segments.
-image: /microsims-old/seven-segment-display/7-segment-display.png
+image: microsims-old/seven-segment-display/7-segment-display.png
 og:image: /microsims-old/seven-segment-display/7-segment-display.png
 twitter:image: /microsims-old/seven-segment-display/7-segment-display.png
 quality_score: 85

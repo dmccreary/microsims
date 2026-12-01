@@ -1,7 +1,7 @@
 ---
 title: MicroSim Directory Audit
 description: Audit three sample MicroSim directories, flag the planted defects line by line, rate each one from cosmetic to breaks-embedding, and check your audit against a rubric.
-image: /sims/microsim-directory-audit/microsim-directory-audit.png
+image: sims/microsim-directory-audit/microsim-directory-audit.png
 og:image: /sims/microsim-directory-audit/microsim-directory-audit.png
 twitter:image: /sims/microsim-directory-audit/microsim-directory-audit.png
 social:

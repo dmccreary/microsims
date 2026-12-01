@@ -1,7 +1,7 @@
 ---
 title: PII Surface Explorer
 description: Classify each field of an illustrative xAPI statement as no PII risk, pseudonymous, direct identifier or uncontrolled free text, check your answers against Chapter 24's analysis, and compare the extra risks of a Full LRS and of LRS-Lite browser storage.
-image: /sims/pii-surface-explorer/pii-surface-explorer.png
+image: sims/pii-surface-explorer/pii-surface-explorer.png
 og:image: /sims/pii-surface-explorer/pii-surface-explorer.png
 twitter:image: /sims/pii-surface-explorer/pii-surface-explorer.png
 social:

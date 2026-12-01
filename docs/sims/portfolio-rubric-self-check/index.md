@@ -1,7 +1,7 @@
 ---
 title: Rubric Self-Check
 description: Rate a draft capstone portfolio against the seven rubric criteria, see points earned and still available for each as a stacked bar chart, and justify which criterion to improve first.
-image: /sims/portfolio-rubric-self-check/portfolio-rubric-self-check.png
+image: sims/portfolio-rubric-self-check/portfolio-rubric-self-check.png
 og:image: /sims/portfolio-rubric-self-check/portfolio-rubric-self-check.png
 twitter:image: /sims/portfolio-rubric-self-check/portfolio-rubric-self-check.png
 social:

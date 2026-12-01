@@ -2,7 +2,7 @@
 title: Rotating Motor
 description: An interactive MicroSim demonstrating rotating motor.
 quality_score: 37
-image: /microsims-old/motor/motor.png
+image: microsims-old/motor/motor.png
 og:image: /microsims-old/motor/motor.png
 twitter:image: /microsims-old/motor/motor.png
 social:

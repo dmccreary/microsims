@@ -1,7 +1,7 @@
 ---
 title: Three Verb Classifier
 description: Classify twelve learner events in a mock Bouncing Ball MicroSim as answered, experienced, interacted or no statement, then see the verb, object type, required result field and the statement's JSON.
-image: /sims/three-verb-classifier/three-verb-classifier.png
+image: sims/three-verb-classifier/three-verb-classifier.png
 og:image: /sims/three-verb-classifier/three-verb-classifier.png
 twitter:image: /sims/three-verb-classifier/three-verb-classifier.png
 social:

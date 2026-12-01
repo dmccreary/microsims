@@ -1,7 +1,7 @@
 ---
 title: Pythagorean Theorem MicroSim
 description: A MicroSim that visually demonstrates the Pythagorean Theorem by showing that the areas of the squares on the two shorter sides of a right triangle add up to the area of the square on the hypotenuse.
-image: /microsims-old/pythagorean-theorem/pythagorean-theorem.png
+image: microsims-old/pythagorean-theorem/pythagorean-theorem.png
 og:image: /microsims-old/pythagorean-theorem/pythagorean-theorem.png
 twitter:image: /microsims-old/pythagorean-theorem/pythagorean-theorem.png
 social:

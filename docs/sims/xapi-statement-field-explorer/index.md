@@ -1,7 +1,7 @@
 ---
 title: xAPI Statement Field Explorer
 description: Click the lines of three real-shaped xAPI statements to tell the actor, verb, object, result and context apart, name the question each part answers, and quiz yourself on where a property lives.
-image: /sims/xapi-statement-field-explorer/xapi-statement-field-explorer.png
+image: sims/xapi-statement-field-explorer/xapi-statement-field-explorer.png
 og:image: /sims/xapi-statement-field-explorer/xapi-statement-field-explorer.png
 twitter:image: /sims/xapi-statement-field-explorer/xapi-statement-field-explorer.png
 social:

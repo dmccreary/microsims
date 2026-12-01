@@ -2,7 +2,7 @@
 title: Lissajous Figures
 description: An interactive MicroSim demonstrating lissajous figures.
 quality_score: 42
-image: /microsims-old/lissajous-figures/lissajous.png
+image: microsims-old/lissajous-figures/lissajous.png
 og:image: /microsims-old/lissajous-figures/lissajous.png
 twitter:image: /microsims-old/lissajous-figures/lissajous.png
 social:

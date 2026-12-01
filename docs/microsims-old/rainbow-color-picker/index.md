@@ -1,7 +1,7 @@
 ---
 title: Rainbow Color Picker
 description: An interactive MicroSim showing a horizontal rainbow band with a slider to select colors and display RGB values.
-image: /microsims-old/rainbow-color-picker/rainbow-color-picker.png
+image: microsims-old/rainbow-color-picker/rainbow-color-picker.png
 og:image: /microsims-old/rainbow-color-picker/rainbow-color-picker.png
 twitter:image: /microsims-old/rainbow-color-picker/rainbow-color-picker.png
 social:

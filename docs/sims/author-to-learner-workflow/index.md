@@ -1,7 +1,7 @@
 ---
 title: From Author to Learner
 description: A clickable workflow that traces a MicroSim from the author's files through mkdocs serve, Git, GitHub, mkdocs gh-deploy and GitHub Pages to the learner's browser.
-image: /sims/author-to-learner-workflow/author-to-learner-workflow.png
+image: sims/author-to-learner-workflow/author-to-learner-workflow.png
 og:image: /sims/author-to-learner-workflow/author-to-learner-workflow.png
 twitter:image: /sims/author-to-learner-workflow/author-to-learner-workflow.png
 social:

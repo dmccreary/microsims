@@ -1,7 +1,7 @@
 ---
 title: Sim Status Rule Explorer
 description: Set the state of a MicroSim's files and predict the lifecycle status that extract-sim-specs.py assigns, then see the ordered rule that decided it.
-image: /sims/sim-status-rule-explorer/sim-status-rule-explorer.png
+image: sims/sim-status-rule-explorer/sim-status-rule-explorer.png
 og:image: /sims/sim-status-rule-explorer/sim-status-rule-explorer.png
 twitter:image: /sims/sim-status-rule-explorer/sim-status-rule-explorer.png
 social:

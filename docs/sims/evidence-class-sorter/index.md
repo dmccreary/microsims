@@ -1,7 +1,7 @@
 ---
 title: Evidence Class Sorter
 description: Assign each interaction in a mock MicroSim to one of the seven evidence classes, name the deciding question, and compare what Full and Compact modes record for it.
-image: /sims/evidence-class-sorter/evidence-class-sorter.png
+image: sims/evidence-class-sorter/evidence-class-sorter.png
 og:image: /sims/evidence-class-sorter/evidence-class-sorter.png
 twitter:image: /sims/evidence-class-sorter/evidence-class-sorter.png
 social:

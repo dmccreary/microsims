@@ -2,7 +2,7 @@
 title: Solar Battery
 description: Solar Battery charges during the day and discharges at night.
 quality_score: 65
-image: /microsims-old/solar-battery/solar-battery.png
+image: microsims-old/solar-battery/solar-battery.png
 og:image: /microsims-old/solar-battery/solar-battery.png
 twitter:image: /microsims-old/solar-battery/solar-battery.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Which Kind of Object Is It?
 description: Drag twelve example cards into four bins to distinguish learning objects, interactive simulations, MicroSims and instrumented MicroSims, with feedback that names the deciding property.
-image: /sims/which-kind-of-object-classifier/which-kind-of-object-classifier.png
+image: sims/which-kind-of-object-classifier/which-kind-of-object-classifier.png
 og:image: /sims/which-kind-of-object-classifier/which-kind-of-object-classifier.png
 twitter:image: /sims/which-kind-of-object-classifier/which-kind-of-object-classifier.png
 social:

@@ -2,7 +2,7 @@
 title: Wave Sums and Fourier Synthesis
 description: Interactive demonstration of wave superposition showing how complex waveforms are created by adding simple sine waves - fundamental to understanding Fourier analysis and signal processing.
 quality_score: 70
-image: /microsims-old/wave-sums/sum-of-waveforms.png
+image: microsims-old/wave-sums/sum-of-waveforms.png
 og:image: /microsims-old/wave-sums/sum-of-waveforms.png
 twitter:image: /microsims-old/wave-sums/sum-of-waveforms.png
 social:

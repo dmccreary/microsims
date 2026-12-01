@@ -1,7 +1,7 @@
 ---
 title: Accessibility Check Walkthrough
 description: Run four human accessibility checks (keyboard-only completion, visible focus, text alternative and no color-only meaning) on three variants of a mock MicroSim, record a Pass or Fail verdict for each, and compare your verdicts with the built-in defects.
-image: /sims/accessibility-check-walkthrough/accessibility-check-walkthrough.png
+image: sims/accessibility-check-walkthrough/accessibility-check-walkthrough.png
 og:image: /sims/accessibility-check-walkthrough/accessibility-check-walkthrough.png
 twitter:image: /sims/accessibility-check-walkthrough/accessibility-check-walkthrough.png
 social:

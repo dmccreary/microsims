@@ -1,7 +1,7 @@
 ---
 title: Verified Poster Pipeline Explorer
 description: Explore the nine steps of the verified poster route, from claim plan to overlay, see the file each step writes and what fails when a step is skipped, then put the shuffled steps back in order.
-image: /sims/verified-poster-pipeline-explorer/verified-poster-pipeline-explorer.png
+image: sims/verified-poster-pipeline-explorer/verified-poster-pipeline-explorer.png
 og:image: /sims/verified-poster-pipeline-explorer/verified-poster-pipeline-explorer.png
 twitter:image: /sims/verified-poster-pipeline-explorer/verified-poster-pipeline-explorer.png
 social:

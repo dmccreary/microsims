@@ -1,7 +1,7 @@
 ---
 title: Redelivery and Idempotency Lab
 description: Deliver statements through an at-least-once stream, crash the processor before it commits, and compare a summary writer that increments with one that recomputes an absolute count from a deduplicated log.
-image: /sims/redelivery-idempotency-lab/redelivery-idempotency-lab.png
+image: sims/redelivery-idempotency-lab/redelivery-idempotency-lab.png
 og:image: /sims/redelivery-idempotency-lab/redelivery-idempotency-lab.png
 twitter:image: /sims/redelivery-idempotency-lab/redelivery-idempotency-lab.png
 social:

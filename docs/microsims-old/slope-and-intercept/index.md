@@ -2,7 +2,7 @@
 title: Slope and Intercept
 description: An interactive MicroSim demonstrating slope and intercept.
 quality_score: 37
-image: /microsims-old/slope-and-intercept/slope.png
+image: microsims-old/slope-and-intercept/slope.png
 og:image: /microsims-old/slope-and-intercept/slope.png
 twitter:image: /microsims-old/slope-and-intercept/slope.png
 social:

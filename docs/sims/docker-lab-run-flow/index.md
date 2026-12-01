@@ -1,7 +1,7 @@
 ---
 title: Docker Lab Run Flow
 description: Follow a Docker Python lab's path from the Run button through docker-lab.js, the local service on port 5001 and a fresh container to the output area, then break it and diagnose which part is missing from the symptom alone.
-image: /sims/docker-lab-run-flow/docker-lab-run-flow.png
+image: sims/docker-lab-run-flow/docker-lab-run-flow.png
 og:image: /sims/docker-lab-run-flow/docker-lab-run-flow.png
 twitter:image: /sims/docker-lab-run-flow/docker-lab-run-flow.png
 social:

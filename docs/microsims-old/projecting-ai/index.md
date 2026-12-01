@@ -1,8 +1,10 @@
 ---
 title: Projecting AI Task Completion to 2030
 description: Interactive visualization showing exponential growth of AI task completion capabilities from 2019 to 2030, with time on the horizontal axis and projected horizons based on 7-month doubling time
-image: /microsims-old/projecting-ai/projecting-ai.png
-og:image: /microsims-old/projecting-ai/projecting-ai.png
+image: microsims-old/projecting-ai/projecting-ai.png
+og:image: microsims-old/projecting-ai/projecting-ai.png
+social:
+  cards: false
 ---
 
 # Projecting AI Task Completion to 2030

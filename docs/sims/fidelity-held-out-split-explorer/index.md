@@ -1,7 +1,7 @@
 ---
 title: Held-Out Split Explorer
 description: Drag a forecast cutoff along one synthetic learner's xAPI timeline and judge which statements may feed a mastery forecast and which leak the held-out assessment.
-image: /sims/fidelity-held-out-split-explorer/fidelity-held-out-split-explorer.png
+image: sims/fidelity-held-out-split-explorer/fidelity-held-out-split-explorer.png
 og:image: /sims/fidelity-held-out-split-explorer/fidelity-held-out-split-explorer.png
 twitter:image: /sims/fidelity-held-out-split-explorer/fidelity-held-out-split-explorer.png
 social:
