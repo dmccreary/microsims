@@ -8,37 +8,36 @@ This file is excluded from the build (`exclude_docs:` in `mkdocs.yml`). It
 tracks gaps the Zensical migration found but did not fix, for the author to
 decide on.
 
-## Live regression: legacy `/sims/<name>/` redirects stop working under Zensical
+## Live regression: legacy `/sims/<name>/` redirects — fixed 2026-12-02
 
-`plugins/legacy_sims_redirects.py` is an `on_post_build` hook that writes a
+`plugins/legacy_sims_redirects.py` was an `on_post_build` hook that wrote a
 small redirect page at `site/sims/<name>/...` for every old MicroSim that
 moved from `docs/sims/<name>/` to `docs/microsims-old/<name>/`, so that old
 bookmarks and external `<iframe>` embeds pointing at the pre-rewrite
-`/sims/<name>/` URLs keep working. As of this migration, that's **109** of
-the 111 directories under `docs/microsims-old/` (the other two still share a
-name with a current `docs/sims/` MicroSim and are correctly skipped by the
-hook) -- confirmed empirically: `mkdocs build` writes exactly **232** such
-redirect HTML files, which fully accounts for the page-count difference
-between the two builders (766 for `mkdocs build`, 534 for `zensical build
--s`, same 534 real content pages either way).
+`/sims/<name>/` URLs kept working. 109 of the 111 directories under
+`docs/microsims-old/` qualified (the other two still share a name with a
+current `docs/sims/` MicroSim and were correctly skipped) — exactly **232**
+redirect HTML files. Zensical never runs `hooks:`, so all 232 silently
+404'd in production from the first `zensical build --clean` deploy on.
 
-Zensical does not run `hooks:` entries at all -- not just the social-preview
-one, any of them. `.github/workflows/docs.yml` builds production with
-`zensical build --clean`, so from the first deploy on this workflow, **all
-232 of those legacy `/sims/<name>/` redirect pages will 404** instead of
-redirecting. This is a real, functional regression (not cosmetic, like the
-social-preview gap was before this migration) for anyone who bookmarked or
-embedded a MicroSim at its old URL before it moved to `microsims-old/`.
+**Fix:** ran the hook one last time under `mkdocs build` to generate its
+232 redirect pages as ground truth, then froze that exact output as 232
+committed static files under `docs/sims/<name>/...` instead of generating
+them at build time. Both builders already copy any non-`.md` file under
+`docs/` verbatim, no hook needed — verified byte-for-byte identical
+between the hook's original output and a fresh no-hook build, under both
+`mkdocs build` and `zensical build --clean`. Removed the hook. Verified
+live in a real browser: both the `main.html` (iframe-embed) and directory
+(`index.html`, lesson-page bookmark) redirect variants fire correctly,
+including query-string and `#fragment` preservation through the redirect.
 
-This needs a hook-free reimplementation before relying on it in production --
-for example, writing the redirect `index.html` files directly into
-`docs/sims/<name>/` as committed static content (or a `static_templates`-style
-approach) so they ship as ordinary files both builders copy verbatim, rather
-than being generated at build time. Left undone here deliberately: this is a
-content/architecture decision for the author, not something to guess at while
-migrating the build tool. The hook stays listed in `mkdocs.yml` so `mkdocs
-build`/`mkdocs serve` keep producing the redirects during the transition
-period.
+**One real tradeoff**, same shape as the slide-viewer fix in
+`ai-for-ee-research`/`intelligent-textbooks`: these 232 files are now a
+point-in-time snapshot, not auto-regenerated. If another MicroSim moves to
+`microsims-old/` in the future, its redirect won't exist until someone
+restores `plugins/legacy_sims_redirects.py` from git history (`git log --
+plugins/legacy_sims_redirects.py` to find it), runs it once more as a
+plain script, and commits the new output the same way.
 
 ## `mkdocs build --strict` does not pass clean (pre-existing, not a regression)
 

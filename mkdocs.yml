@@ -372,16 +372,19 @@ exclude_docs: |
   **/*cover-prompt*.md
   **/TODO.md
 
-# plugins/legacy_sims_redirects.py cannot run under Zensical -- `hooks:` is
-# unsupported there (Zensical ignores every entry here silently). It is kept
-# so `mkdocs build`/`mkdocs serve` still work during the transition, but the
-# production site (built via `zensical build --clean` in
-# .github/workflows/docs.yml) will NOT get the 232 legacy /sims/<name>/
-# redirect pages this hook generates for MicroSims that moved to
-# /microsims-old/<name>/. See docs/TODO.md -- this is a real, documented live
-# regression, left to the author's own decision rather than guessed at.
+# plugins/legacy_sims_redirects.py (an on_post_build hook that generated 232
+# legacy /sims/<name>/ redirect pages for MicroSims moved to
+# /microsims-old/<name>/) has been removed: Zensical never runs `hooks:`, so
+# those redirects were silently missing in production -- confirmed as a real
+# live regression. Fixed by running the hook one last time under MkDocs,
+# freezing its 232 generated redirect pages as committed static files under
+# docs/sims/<name>/ instead of generating them at build time -- both
+# builders already copy any non-.md file under docs/ verbatim, no hook
+# needed. If a MicroSim is moved to microsims-old/ again in the future, the
+# hook's logic (still in git history) would need to be re-run once more to
+# generate any new redirects; it won't run automatically anymore. See
+# docs/TODO.md for the full writeup.
 hooks:
-  - plugins/legacy_sims_redirects.py
   - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
