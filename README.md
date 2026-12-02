@@ -4,6 +4,7 @@
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen)](https://dmccreary.github.io/microsims/)
 [![Made with MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-blue)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=MaterialForMkDocs&logoColor=white)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![p5.js](https://img.shields.io/badge/Built%20with-p5.js-pink)](https://p5js.org/)
 
 **Educational interactive simulations created with generative AI tools and p5.js**
@@ -44,14 +45,18 @@ cd microsims
 
 # Install MkDocs (requires Python)
 pip install mkdocs mkdocs-material
+pip install zensical   # the new one
 
 # Serve locally
 mkdocs serve
+# or: zensical serve
 ```
 
 ### Build Commands
 - `mkdocs serve` - Preview site locally
 - `mkdocs build` - Build static site
+- `zensical serve` - Preview site locally (Zensical, the Rust-based successor to MkDocs)
+- `zensical build -s` - Build static site (Zensical)
 - `python src/mk-gallery.py` - Generate simulation gallery
 - `python src/validate-yaml-file.py <file>` - Validate simulation metadata
 
@@ -102,6 +107,7 @@ This project is built upon several outstanding open source projects:
 - **[p5.js](https://p5js.org/)** - Creative coding JavaScript library for interactive graphics
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Material Design theme for MkDocs
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 
 ### AI Tools
 - **[ChatGPT](https://openai.com/chatgpt)** by OpenAI - Used for generating simulation code and documentation
