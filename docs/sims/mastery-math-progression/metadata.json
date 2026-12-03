@@ -1,0 +1,118 @@
+{
+  "title": "Mastery Math Progression",
+  "description": "An interactive knowledge graph of 25 math topics from 3rd-grade arithmetic to AP Calculus BC. Learners practice topics with immediate feedback, master them after three correct answers, unlock dependent topics, review mastered topics on an expanding spaced-repetition schedule, and export a personalized Markdown lesson plan framed by The Diamond Age of Learning.",
+  "creator": "Dan McCreary",
+  "date": "2026-12-03",
+  "subject": [
+    "Mathematics",
+    "Mastery Learning",
+    "Knowledge Graphs",
+    "Spaced Repetition",
+    "Active Learning",
+    "Intelligent Textbooks"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "contributor": [
+    "Grok Bot"
+  ],
+  "identifier": "https://dmccreary.github.io/microsims/sims/mastery-math-progression/",
+  "publisher": "MicroSims Educational Platform",
+  "educationalLevel": "Elementary, Middle School, High School, Teacher Education",
+  "learningResourceType": "simulation",
+  "audience": "Students, Educators, Instructional Designers",
+  "version": "1.0.0",
+  "bloomLevel": [
+    "Remember",
+    "Understand",
+    "Apply",
+    "Analyze"
+  ],
+  "concepts": [
+    "Knowledge Graph",
+    "Prerequisite",
+    "Mastery Learning",
+    "Learning Frontier",
+    "Spaced Repetition",
+    "Retrieval Practice",
+    "Personalized Lesson Plan"
+  ],
+  "prerequisites": [
+    "Basic idea of a directed graph (nodes and arrows)"
+  ],
+  "learningObjectives": [
+    "Explain how prerequisite edges in a knowledge graph determine which topics a learner is ready to study",
+    "Identify a learner's frontier: topics whose prerequisites are all mastered",
+    "Describe how expanding spaced-repetition intervals schedule reviews and how a missed review shortens the interval",
+    "Use retrieval practice with immediate feedback to move a topic to mastery"
+  ],
+  "library": "p5.js",
+  "libraryVersion": "2.3.4",
+  "canvasDimensions": "1000x750 (initial)",
+  "responsive": true,
+  "controls": [
+    {
+      "type": "slider",
+      "label": "Progress",
+      "min": 0,
+      "max": 25,
+      "default": 9,
+      "description": "Builds a demo learner who has mastered the first N topics in prerequisite order, one every two days, and has started the next frontier topic."
+    },
+    {
+      "type": "button",
+      "label": "Next Day",
+      "description": "Advances the simulated day so spaced-repetition reviews come due."
+    },
+    {
+      "type": "button",
+      "label": "Export Lesson Plan",
+      "description": "Downloads a Markdown lesson plan for the selected topic, or for the learner's current frontier when nothing is selected."
+    },
+    {
+      "type": "button",
+      "label": "Reset",
+      "description": "Starts a new learner on day 1 with nothing mastered."
+    }
+  ],
+  "simulationModel": {
+    "modelType": "Learner model over a prerequisite graph",
+    "variables": [
+      "simulated day",
+      "practice progress per topic (0 to 3)",
+      "review level per mastered topic",
+      "next review day per mastered topic"
+    ],
+    "assumptions": [
+      "Three correct practice answers count as mastery",
+      "Review intervals expand 1, 3, 7, 14, 30 days after each passed review",
+      "A missed review steps the interval back one level"
+    ],
+    "limitations": [
+      "25 topics stand in for a real graph of thousands",
+      "Two multiple-choice questions per topic",
+      "Learner state is not saved between page loads"
+    ]
+  },
+  "visualizationType": [
+    "network",
+    "interactive-demo"
+  ],
+  "pedagogical": {
+    "pattern": "practice",
+    "bloomAlignment": [
+      "remember",
+      "understand",
+      "apply",
+      "analyze"
+    ],
+    "pacing": "self-paced",
+    "feedbackType": [
+      "corrective",
+      "explanatory"
+    ],
+    "interactionStyle": "select"
+  }
+}

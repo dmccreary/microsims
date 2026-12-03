@@ -642,6 +642,12 @@ These MicroSims were generated for the current edition of this book (MicroSims 2
 
     Walk depends-on edges upstream through a seven-concept learning graph to tell a concept whose own evidence is weak from one whose weakness traces…
 
+- **[Mastery Math Progression](./mastery-math-progression/index.md)**
+
+    ![Mastery Math Progression](./mastery-math-progression/mastery-math-progression.png)
+
+    Follow a learner through 25 math topics from 3rd-grade arithmetic to AP Calculus BC, with mastery states, spaced-repetition reviews, immediate practice feedback and an exportable Diamond Age lesson plan.
+
 </div>
 
 ## Chapter 19: Evaluating the Predictive Fidelity of the xAPI Stream
