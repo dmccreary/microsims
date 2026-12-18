@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MicroSims for Education: 30-second promo, narrated by Bounce</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+<script>
+/* One-time layout switch (not an animation timer). The renderer writes data-format on <html>;
+   to preview the vertical layout in a browser, open this page with ?format=portrait */
+(function(){var m=location.search.match(/format=(\w+)/);if(m)document.documentElement.setAttribute('data-format',m[1]);})();
+</script>
+<script src="narration.js"></script>
+<style>
+body{margin:0;background:#eef5ff}
+
+/* ---------- layout tokens: one set per format ----------
+   landscape = 1280 x 720  -> 1920 x 1080 (YouTube, LinkedIn)
+   portrait  =  720 x 1280 -> 1080 x 1920 (9:16: YouTube Shorts, TikTok, Reels)
+   The card is drawn at 740 x 510 and scaled by --card-s. Bounce's iframe keeps his
+   frame's 2264:1614 aspect; his figure fills about 38-77 % of its width and 25-99 % of its
+   height. Keyframes are shared by both layouts. */
+:root{
+  --W:1280px; --H:720px;
+  --cap-l:48px; --cap-t:30px; --cap-w:1184px; --kick-fs:15px; --head-fs:44px; --head-mt:8px;
+  --card-l:500px; --card-t:128px; --card-s:1;
+  --bn-l:-40px; --bn-t:350px; --bn-w:520px; --bn-h:371px;
+  --bub-l:40px; --bub-t:150px; --bub-w:420px; --bub-fs:26px; --bub-minh:112px;
+  --tail-l:150px; --tail-t:calc(100% - 2px); --tail-rot:0deg;
+  --prog-l:500px; --prog-t:664px; --prog-w:740px;
+}
+:root[data-format=portrait]{
+  --W:720px; --H:1280px;
+  --cap-l:40px; --cap-t:172px; --cap-w:600px; --kick-fs:18px; --head-fs:46px; --head-mt:10px;
+  --card-l:40px; --card-t:332px; --card-s:.865;
+  --bn-l:-60px; --bn-t:700px; --bn-w:456px; --bn-h:325px;
+  --bub-l:318px; --bub-t:798px; --bub-w:322px; --bub-fs:28px; --bub-minh:146px;
+  --tail-l:-22px; --tail-t:60px; --tail-rot:90deg;
+  --prog-l:40px; --prog-t:1012px; --prog-w:600px;
+}
+
+/* ---------- stage + chrome ---------- */
+.root{position:relative;width:var(--W);height:var(--H);overflow:hidden}
+.stage{position:absolute;inset:0;overflow:hidden;font-family:'Rubik',system-ui,sans-serif;color:#1f2a44;
+  background:radial-gradient(900px 700px at 15% 85%,#fff3e4 0%,transparent 60%),linear-gradient(160deg,#e3efff 0%,#f4f8ff 55%,#fff6ea 100%)}
+.pause-input{position:absolute;right:16px;bottom:16px;width:44px;height:44px;margin:0;opacity:0;z-index:30;cursor:pointer}
+.pause-btn{position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;border:1.5px solid #9fb4d4;background:#fff;display:flex;align-items:center;justify-content:center;z-index:29}
+.pause-input:focus-visible ~ .pause-btn{outline:2px solid #117bf2;outline-offset:3px}
+.pause-input:checked ~ .stage *{animation-play-state:paused !important}
+
+.cover{position:absolute;inset:0;background:#eef5ff;z-index:20;pointer-events:none;animation:cover 30s linear infinite both}
+.cap{position:absolute;left:var(--cap-l);top:var(--cap-t);width:var(--cap-w);opacity:0}
+.kick{font-size:var(--kick-fs);font-weight:500;line-height:1;letter-spacing:.14em;text-transform:uppercase;color:#117bf2}
+.head{font-size:var(--head-fs);font-weight:700;line-height:1.1;margin-top:var(--head-mt);text-wrap:balance}
+.head em{font-style:normal;color:#e8542d}
+.cap1{animation:cap1 30s ease-out infinite both}
+.cap2{animation:cap2 30s ease-out infinite both}
+.cap3{animation:cap3 30s ease-out infinite both}
+.cap4{animation:cap4 30s ease-out infinite both}
+.cap5{animation:cap5 30s ease-out infinite both}
+.cap6{animation:cap6 30s ease-out infinite both}
+
+.prog-track,.prog-fill{position:absolute;left:var(--prog-l);top:var(--prog-t);width:var(--prog-w);height:4px;border-radius:2px}
+.prog-track{background:#d3e0f2}
+.prog-fill{background:#117bf2;transform-origin:0 50%;animation:prog 30s linear infinite both}
+
+/* ---------- Bounce and his speech bubble ---------- */
+.bounce{position:absolute;left:var(--bn-l);top:var(--bn-t);width:var(--bn-w);height:var(--bn-h);border:0;background:transparent;z-index:6;pointer-events:none}
+.bubble{position:absolute;left:var(--bub-l);top:var(--bub-t);width:var(--bub-w);min-height:var(--bub-minh);box-sizing:border-box;padding:18px 22px;
+  background:#fff;border-radius:22px;box-shadow:0 10px 30px rgba(31,42,68,.16);z-index:7;opacity:0;animation:bubble 30s ease-out infinite both}
+.bubble::after{content:"";position:absolute;left:var(--tail-l);top:var(--tail-t);width:0;height:0;border:16px solid transparent;border-top:22px solid #fff;
+  transform:rotate(var(--tail-rot));transform-origin:50% 0}
+.chunk{position:absolute;left:22px;right:22px;top:18px;font-size:var(--bub-fs);font-weight:500;line-height:1.3;opacity:0}
+.w{border-radius:6px;padding:0 2px;margin:0 -2px}
+
+/* ---------- the card: 740 x 510, scaled per format ---------- */
+.card{position:absolute;left:var(--card-l);top:var(--card-t);width:740px;height:510px;transform:scale(var(--card-s));transform-origin:0 0;
+  border-radius:22px;background:#fff;box-shadow:0 18px 50px rgba(31,42,68,.18);overflow:hidden;z-index:3}
+.layer{position:absolute;inset:0;opacity:0;overflow:hidden}
+.L1{animation:L1 30s linear infinite both}
+.L2{animation:L2 30s ease-out infinite both}
+.L3{animation:L3 30s linear infinite both}
+.L4{animation:L4 30s linear infinite both}
+.L5{animation:L5 30s linear infinite both}
+.L6{animation:L6 30s linear infinite both}
+.L7{animation:L7 30s linear infinite both}
+.L8{animation:L8 30s linear infinite both}
+.L9{animation:L9 30s ease-out infinite both}
+.shot{position:absolute;left:0;top:0;display:block}
+.ring{position:absolute;border:4px solid #e8542d;border-radius:999px;box-shadow:0 0 0 6px rgba(232,84,45,.18);opacity:0}
+
+/* scene 1: the Bouncing Ball MicroSim (the book's "Hello World"), its ball animated here */
+.bb-hide{position:absolute;left:205px;top:205px;width:54px;height:54px;background:#eff8ff}
+.bx{position:absolute;left:1px;top:77px;animation:bx 3.2s linear infinite alternate both}
+.by{animation:by .8s linear infinite alternate both}
+.ball{width:46px;height:46px;border-radius:50%;background:#0000ff}
+
+/* scene 2: describe it, AI builds it */
+.p-label{position:absolute;left:40px;top:34px;font-size:18px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#117bf2}
+.p-box{position:absolute;left:40px;top:76px;width:660px;height:220px;box-sizing:border-box;border:2px solid #c8d6ea;border-radius:18px;padding:26px 30px}
+.p-line{display:block;font-size:36px;line-height:1.4;white-space:nowrap}
+.type1{animation:type1 30s steps(23,end) infinite both}
+.type2{animation:type2 30s steps(33,end) infinite both}
+.p-btn{position:absolute;left:470px;top:330px;width:230px;height:64px;border-radius:999px;background:#117bf2;color:#fff;font-size:26px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;gap:10px;animation:btn 30s ease-out infinite both}
+.spark{position:absolute;font-size:30px;color:#ffb21e;opacity:0;animation:spark 30s ease-out infinite both}
+
+/* scene 2b: the Projectile Motion MicroSim, its cannon fired here */
+.trail{position:absolute;left:0;top:0}
+.trail path{fill:none;stroke:rgba(47,79,79,.45);stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;animation:trail 30s linear infinite both}
+.shotball{position:absolute;left:0;top:0;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:#2f4f4f;
+  offset-path:path('M84 329 Q 380 -60 690 384');offset-rotate:0deg;animation:fly 30s linear infinite both}
+
+/* scene 3: any browser, one line */
+.dev{position:absolute;background:#1f2a44;box-shadow:0 10px 24px rgba(31,42,68,.25);opacity:0}
+.dev img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:0 0;border-radius:inherit}
+.dev-l{left:30px;top:44px;width:400px;height:250px;border:12px solid #1f2a44;border-radius:12px;animation:dev1 30s ease-out infinite both}
+.dev-lb{left:0;top:306px;width:484px;height:18px;border-radius:0 0 14px 14px;background:#9fb0c6;animation:dev1 30s ease-out infinite both}
+.dev-t{left:476px;top:70px;width:156px;height:230px;border:11px solid #1f2a44;border-radius:20px;animation:dev2 30s ease-out infinite both}
+.dev-p{left:652px;top:128px;width:62px;height:156px;border:7px solid #1f2a44;border-radius:16px;animation:dev3 30s ease-out infinite both}
+.code{position:absolute;left:30px;top:372px;width:680px;height:96px;box-sizing:border-box;border-radius:16px;background:#1f2a44;color:#e6edf7;
+  font-family:'JetBrains Mono',ui-monospace,monospace;font-size:21px;line-height:96px;padding:0 24px;white-space:nowrap;opacity:0;animation:code 30s ease-out infinite both}
+.code .t{color:#7fc4ff}.code .a{color:#ffb86b}.code .s{color:#a6e3a1}
+
+/* scene 4a: about 5,000, and growing */
+.count{position:absolute;left:0;top:70px;width:740px;text-align:center}
+.win{height:150px;overflow:hidden}
+.strip{animation:strip 30s steps(10,end) infinite both}
+.num{height:150px;line-height:150px;font-size:132px;font-weight:700;color:#117bf2;letter-spacing:-.02em}
+.unit{font-size:44px;font-weight:700;margin-top:6px}
+.more{display:inline-block;margin-top:26px;padding:10px 26px;border-radius:999px;background:#fff0e8;color:#c4401c;border:2px solid #f3b49c;font-size:28px;font-weight:500;
+  opacity:0;animation:more 30s ease-out infinite both}
+
+/* scene 4b-d: the faceted search, then similar MicroSims */
+.kb{animation:kb 30s linear infinite both;transform-origin:30% 30%}
+.r-phys{left:309px;top:60px;width:80px;height:25px;animation:ringA 30s ease-out infinite both}
+.r-appl{left:397px;top:60px;width:69px;height:25px;animation:ringB 30s ease-out infinite both}
+.r-side{left:34px;top:286px;width:226px;height:24px;border-radius:10px;animation:ringB 30s ease-out infinite both}
+.r-sim{left:255px;top:141px;width:91px;height:27px;animation:ringC 30s ease-out infinite both}
+.cursor{position:absolute;left:388px;top:340px;width:34px;height:40px;animation:cursor 30s ease-in-out infinite both;z-index:2}
+.click{position:absolute;left:375px;top:329px;width:40px;height:40px;border-radius:50%;background:rgba(17,123,242,.35);animation:click 30s ease-out infinite both}
+
+/* scene 5: the book */
+.cov{position:absolute;left:40px;top:26px;width:660px;border-radius:12px;box-shadow:0 6px 18px rgba(31,42,68,.18)}
+.url{position:absolute;left:0;top:388px;width:740px;text-align:center;font-size:31px;font-weight:700;color:#117bf2}
+.free{position:absolute;left:0;top:440px;width:740px;text-align:center;opacity:0;animation:free 30s ease-out infinite both}
+.free span{display:inline-block;padding:8px 24px;border-radius:999px;background:#e8542d;color:#fff;font-size:24px;font-weight:700}
+
+/* ---------- keyframes: 30 s master loop (1 s = 3.333 %) ---------- */
+@keyframes cover{0%,1.333%{opacity:1} 3.333%,97.333%{opacity:0} 100%{opacity:1}}
+@keyframes prog{0%{transform:scaleX(0)} 100%{transform:scaleX(1)}}
+@keyframes cap1{0%,2.667%{opacity:0;transform:translateY(10px)} 4%,16%{opacity:1;transform:none} 17%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes cap2{0%,18%{opacity:0;transform:translateY(10px)} 19.333%,31.333%{opacity:1;transform:none} 32.333%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes cap3{0%,33.333%{opacity:0;transform:translateY(10px)} 34.667%,44.667%{opacity:1;transform:none} 45.667%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes cap4{0%,47%{opacity:0;transform:translateY(10px)} 48.333%,55.333%{opacity:1;transform:none} 56.333%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes cap5{0%,56.667%{opacity:0;transform:translateY(10px)} 58%,77%{opacity:1;transform:none} 78%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes cap6{0%,79.667%{opacity:0;transform:translateY(10px)} 81%,100%{opacity:1;transform:none}}
+@keyframes bubble{0%,1.333%{opacity:0;transform:scale(.92)} 2.333%,90.333%{opacity:1;transform:none} 91.333%,100%{opacity:0;transform:scale(.96)}}
+
+/* scene layers */
+@keyframes L1{0%,16.667%{opacity:1} 17.667%,100%{opacity:0}}
+@keyframes L2{0%,17.333%{opacity:0;transform:scale(.97)} 18.333%,27.167%{opacity:1;transform:none} 27.833%,100%{opacity:0}}
+@keyframes L3{0%,27.333%{opacity:0} 28.167%,32%{opacity:1} 32.667%,100%{opacity:0}}
+@keyframes L4{0%,32.5%{opacity:0} 33.333%,45.333%{opacity:1} 46.167%,100%{opacity:0}}
+@keyframes L5{0%,46.167%{opacity:0} 47%,55.667%{opacity:1} 56.5%,100%{opacity:0}}
+@keyframes L6{0%,56.167%{opacity:0} 57%,60.833%{opacity:1} 61.5%,100%{opacity:0}}
+@keyframes L7{0%,60.833%{opacity:0} 61.5%,68.667%{opacity:1} 69.333%,100%{opacity:0}}
+@keyframes L8{0%,68.667%{opacity:0} 69.333%,78%{opacity:1} 78.667%,100%{opacity:0}}
+@keyframes L9{0%,78.333%{opacity:0;transform:scale(.97)} 79.333%,100%{opacity:1;transform:none}}
+
+/* scene 1: the ball (short loops, seeked like the rest) */
+@keyframes bx{from{transform:translateX(0)} to{transform:translateX(692px)}}
+@keyframes by{from{transform:translateY(0)} to{transform:translateY(339px)}}
+
+/* scene 2: typing 6.40-6.95 s and 6.95-7.65 s ("Describe" 6.38); Build pressed 8.0 s ("AI" 8.07) */
+@keyframes type1{0%,21.333%{clip-path:inset(0 100% 0 0)} 23.167%,100%{clip-path:inset(0 0 0 0)}}
+@keyframes type2{0%,23.167%{clip-path:inset(0 100% 0 0)} 25.5%,100%{clip-path:inset(0 0 0 0)}}
+@keyframes btn{0%,26.5%{transform:none;box-shadow:0 0 0 0 rgba(17,123,242,0)} 26.833%{transform:scale(.92);box-shadow:0 0 0 0 rgba(17,123,242,.5)} 27.333%,100%{transform:none;box-shadow:0 0 0 22px rgba(17,123,242,0)}}
+@keyframes spark{0%,26.833%{opacity:0;transform:translate(0,0) scale(.4)} 27.167%{opacity:1;transform:translate(var(--dx),var(--dy)) scale(1.1)} 27.833%,100%{opacity:0;transform:translate(calc(var(--dx) * 1.6),calc(var(--dy) * 1.6)) scale(.8)}}
+
+/* scene 2b: fired 8.45 s, lands 9.55 s */
+@keyframes fly{0%,28.167%{offset-distance:0%;opacity:0} 28.2%{offset-distance:0%;opacity:1} 31.833%,100%{offset-distance:100%;opacity:1}}
+@keyframes trail{0%,28.167%{stroke-dashoffset:1} 31.833%,100%{stroke-dashoffset:0}}
+
+/* scene 3: laptop 10.0 s, tablet 10.4 s, phone 10.75 s ("browser"), the line 11.7 s ("line") */
+@keyframes dev1{0%,33.333%{opacity:0;transform:translateY(18px) scale(.94)} 34.667%,100%{opacity:1;transform:none}}
+@keyframes dev2{0%,34.667%{opacity:0;transform:translateY(18px) scale(.94)} 36%,100%{opacity:1;transform:none}}
+@keyframes dev3{0%,35.833%{opacity:0;transform:translateY(18px) scale(.94)} 37.167%,100%{opacity:1;transform:none}}
+@keyframes code{0%,39%{opacity:0;transform:translateY(26px)} 40.333%,100%{opacity:1;transform:none}}
+
+/* scene 4a: count 14.45-15.2 s ("thousand" 14.75), "more every day" 16.0 s */
+@keyframes strip{0%,48.167%{transform:translateY(0)} 50.667%,100%{transform:translateY(-1500px)}}
+@keyframes more{0%,53.333%{opacity:0;transform:translateY(10px)} 54.667%,100%{opacity:1;transform:none}}
+
+/* scene 4b-d: search 16.85 s, filters 18.4 s ("subject") and 19.3 s ("Bloom's"),
+   cursor to Similar MicroSims, click 20.43 s ("find"), similar 20.7 s, 75 % ring 21.12 s ("reuse") */
+@keyframes kb{0%,56.167%{transform:scale(1)} 61.5%,100%{transform:scale(1.05)}}
+@keyframes ringA{0%,61.333%{opacity:0;transform:scale(1.35)} 62.333%,68.667%{opacity:1;transform:none} 69.333%,100%{opacity:0}}
+@keyframes ringB{0%,64.333%{opacity:0;transform:scale(1.35)} 65.333%,68.667%{opacity:1;transform:none} 69.333%,100%{opacity:0}}
+@keyframes ringC{0%,70.4%{opacity:0;transform:scale(1.35)} 71.4%,78%{opacity:1;transform:none} 78.667%,100%{opacity:0}}
+@keyframes cursor{0%,65.667%{opacity:0;transform:translate(150px,110px)} 66.333%{opacity:1;transform:translate(130px,96px)} 67.833%,68%{opacity:1;transform:none} 68.1%{opacity:1;transform:scale(.88)} 68.5%,68.667%{opacity:1;transform:none} 69.333%,100%{opacity:0;transform:none}}
+@keyframes click{0%,68.1%{opacity:0;transform:scale(.3)} 68.2%{opacity:1;transform:scale(.4)} 69.333%,100%{opacity:0;transform:scale(2.4)}}
+
+/* scene 5: "Free" 25.38 s */
+@keyframes free{0%,84.6%{opacity:0;transform:translateY(10px)} 85.933%,100%{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="root">
+  <input class="pause-input no-video" type="checkbox" aria-label="Pause the animation">
+  <div class="pause-btn no-video" aria-hidden="true">&#10074;&#10074;</div>
+  <div class="stage">
+
+    <div class="cap cap1"><div class="kick">MicroSims for Education</div><div class="head">Every lesson. <em>A simulation.</em></div></div>
+    <div class="cap cap2"><div class="kick">MicroSims for Education</div><div class="head">Describe it &rarr; <em>AI builds it</em></div></div>
+    <div class="cap cap3"><div class="kick">MicroSims for Education</div><div class="head">Any browser. <em>One line to embed.</em></div></div>
+    <div class="cap cap4"><div class="kick">MicroSims for Education</div><div class="head"><em>5,000</em> MicroSims, and growing</div></div>
+    <div class="cap cap5"><div class="kick">MicroSims for Education</div><div class="head">Search &middot; Find similar &middot; <em>Reuse</em></div></div>
+    <div class="cap cap6"><div class="kick">MicroSims for Education</div><div class="head">Free for <em>your classroom</em></div></div>
+
+    <div class="card">
+      <div class="layer L1">
+        <img class="shot" src="img/bouncing-ball.jpg" width="740" alt="">
+        <div class="bb-hide"></div>
+        <div class="bx"><div class="by"><div class="ball"></div></div></div>
+      </div>
+
+      <div class="layer L2">
+        <div class="p-label">Describe your MicroSim</div>
+        <div class="p-box">
+          <span class="p-line type1">A cannon firing a ball,</span>
+          <span class="p-line type2">with sliders for angle and speed.</span>
+        </div>
+        <div class="p-btn">Build it <span aria-hidden="true">&#10024;</span></div>
+        <div class="spark" style="--dx:-70px;--dy:-60px;left:560px;top:340px">&#10022;</div>
+        <div class="spark" style="--dx:60px;--dy:-70px;left:640px;top:340px">&#10022;</div>
+        <div class="spark" style="--dx:90px;--dy:20px;left:660px;top:360px">&#10022;</div>
+        <div class="spark" style="--dx:-90px;--dy:30px;left:520px;top:360px">&#10022;</div>
+      </div>
+
+      <div class="layer L3">
+        <img class="shot" src="img/projectile-motion.jpg" width="740" alt="">
+        <svg class="trail" width="740" height="510" viewBox="0 0 740 510"><path pathLength="1" d="M84 329 Q 380 -60 690 384"/></svg>
+        <div class="shotball"></div>
+      </div>
+
+      <div class="layer L4">
+        <div class="dev dev-l"><img src="img/projectile-motion.jpg" alt=""></div>
+        <div class="dev dev-lb"></div>
+        <div class="dev dev-t"><img src="img/bouncing-ball.jpg" alt=""></div>
+        <div class="dev dev-p"><img src="img/projectile-motion.jpg" alt=""></div>
+        <div class="code"><span class="t">&lt;iframe</span> <span class="a">src</span>=<span class="s">"&hellip;/projectile-motion/main.html"</span><span class="t">&gt;</span></div>
+      </div>
+
+      <div class="layer L5">
+        <div class="count">
+          <div class="win"><div class="strip">
+            <div class="num">0</div><div class="num">500</div><div class="num">1,000</div><div class="num">1,500</div>
+            <div class="num">2,000</div><div class="num">2,500</div><div class="num">3,000</div><div class="num">3,500</div>
+            <div class="num">4,000</div><div class="num">4,500</div><div class="num">5,000</div>
+          </div></div>
+          <div class="unit">MicroSims</div>
+          <div class="more">+ more every day</div>
+        </div>
+      </div>
+
+      <div class="layer L6"><div class="kb" style="position:absolute;inset:0">
+        <img class="shot" src="img/search-all.jpg" width="1085" alt="">
+      </div></div>
+
+      <div class="layer L7">
+        <img class="shot" src="img/search-filtered.jpg" width="1044" style="top:-180px" alt="">
+        <div class="ring r-phys"></div><div class="ring r-appl"></div><div class="ring r-side"></div>
+        <div class="click"></div>
+        <svg class="cursor" viewBox="0 0 34 40" aria-hidden="true"><path d="M3 2 L3 32 L11 25 L17 38 L23 35 L17 22 L28 22 Z" fill="#1f2a44" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      </div>
+
+      <div class="layer L8">
+        <img class="shot" src="img/search-similar.jpg" width="1115" style="top:-324px" alt="">
+        <div class="ring r-sim"></div>
+      </div>
+
+      <div class="layer L9">
+        <img class="cov" src="img/cover.jpg" alt="MicroSims for Education">
+        <div class="url">dmccreary.github.io/microsims</div>
+        <div class="free"><span>Free for your classroom</span></div>
+      </div>
+    </div>
+
+    <div class="bubble" aria-live="off"></div>
+    <!-- Bounce, in his render mode: the renderer steps his clock through window.__seek -->
+    <iframe class="bounce" src="../../../bounce-avatar/frame.html?render&amp;seed=7" title="Bounce" scrolling="no"></iframe>
+
+    <div class="prog-track"></div><div class="prog-fill"></div>
+    <div class="cover"></div>
+  </div>
+</div>
+
+<script>
+/* One-time setup (no timers): send Bounce the narration timeline, and build the caption
+   chunks in his speech bubble as Web Animations on the same 30 s loop, so the renderer
+   seeks them with everything else. Times come from narration.js (make_narration.py). */
+(function(){
+  var N=window.NARRATION||{segments:[]}, LOOP=30000, bubble=document.querySelector('.bubble');
+  var frame=document.querySelector('.bounce');
+  function send(){
+    frame.contentWindow.postMessage({b3plugin:'init',features:[]},'*');
+    frame.contentWindow.postMessage({b3plugin:'timeline',value:{segments:N.segments}},'*');
+  }
+  frame.addEventListener('load',send);
+  window.addEventListener('message',function(e){if(e.source===frame.contentWindow&&e.data&&e.data.b3plugin==='hello')send()});
+
+  function win(el,a,b,on,off){ // show "on" from a to b (ms), "off" otherwise
+    var e=0.0004, A=Math.max(e,a/LOOP), B=Math.min(1-e,b/LOOP);
+    el.animate([Object.assign({offset:0},off),Object.assign({offset:A-e},off),Object.assign({offset:A},on),
+                Object.assign({offset:B},on),Object.assign({offset:B+e},off),Object.assign({offset:1},off)],
+               {duration:LOOP,iterations:Infinity,fill:'both'});
+  }
+  var OFFW={backgroundColor:'rgba(17,123,242,0)',color:'#1f2a44'}, ONW={backgroundColor:'#117bf2',color:'#ffffff'};
+  var chunks=[];
+  N.segments.forEach(function(s){
+    var text=s.text,pos=0,words=s.pieces.map(function(w){
+      var at=text.indexOf(w.text,pos); if(at<0)at=pos;
+      var end=at+w.text.length; while(end<text.length&&/[,.!?;:'’]/.test(text[end]))end++;
+      var o={text:text.slice(at,end),s:w.startMs,e:w.endMs}; pos=end; return o;});
+    var cur=[];
+    words.forEach(function(w,i){
+      cur.push(w);
+      var len=cur.map(function(x){return x.text}).join(' ').length;
+      var nx=words[i+1], grow=nx?len+1+nx.text.length:0;
+      if(!nx||/[.!?]$/.test(w.text)||(/,$/.test(w.text)&&len>14)||grow>38){chunks.push(cur);cur=[];}
+    });
+  });
+  chunks.forEach(function(c,i){
+    var el=document.createElement('div'); el.className='chunk';
+    c.forEach(function(w,j){
+      var sp=document.createElement('span'); sp.className='w'; sp.textContent=w.text;
+      el.appendChild(sp); if(j<c.length-1)el.appendChild(document.createTextNode(' '));
+      var next=c[j+1]?c[j+1].s:w.e+120; win(sp,w.s-40,Math.max(w.e,next-40),ONW,OFFW);
+    });
+    bubble.appendChild(el);
+    var a=c[0].s-150, nxt=chunks[i+1], b=nxt&&nxt[0].s-c[c.length-1].e<900 ? nxt[0].s-150 : c[c.length-1].e+700;
+    win(el,a,b,{opacity:1},{opacity:0});
+  });
+})();
+</script>
+</body>
+</html>
