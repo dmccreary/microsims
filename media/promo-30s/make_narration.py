@@ -63,9 +63,9 @@ def main():
     chains = "".join(f"[{k}:a]aresample=48000,adelay={d}|{d}[a{k}];" for k, d in enumerate(delays))
     mix = "".join(f"[a{k}]" for k in range(len(delays)))
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", *inputs, "-filter_complex",
-                    f"{chains}{mix}amix=inputs={len(delays)}:normalize=0,apad,atrim=0:{DURATION},"
+                    f"{chains}{mix}amix=inputs={len(delays)}:normalize=0,apad=whole_dur={DURATION},"
                     f"aformat=channel_layouts=stereo[out]",
-                    "-map", "[out]", "-ar", "48000", str(work / "narration.wav")], check=True)
+                    "-map", "[out]", "-t", str(DURATION), "-ar", "48000", str(work / "narration.wav")], check=True)
     words = sum(len(s["pieces"]) for s in segments)
     print(f"narration: {len(segments)} lines, {words} words -> narration.js and {work}/narration.wav")
 

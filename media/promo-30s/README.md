@@ -15,11 +15,11 @@ only this recipe is. Upload steps are in [PORTRAIT.md](PORTRAIT.md) and [LANDSCA
 
 | Time | Bounce says | On screen |
 |---|---|---|
-| 0:00-0:05 | "Hi, I'm Bounce!" *(a short pause)* "What if every lesson had a simulation your students could play with?" | **Every lesson. A simulation.** The book's Bouncing Ball MicroSim, ball bouncing |
+| 0:00-0:06 | "Hi!" *(a short pause)* "I'm Bounce!" *(a short pause)* "What if every lesson had a simulation your students could play with?" | **Every lesson. A simulation.** The book's Bouncing Ball MicroSim, ball bouncing |
 | 0:06-0:10 | "That's a MicroSim. Describe one in plain words, and AI builds it for you." | **Describe it -> AI builds it.** A request is typed, Build is pressed, Projectile Motion fires |
-| 0:10-0:14 | "It runs in any browser, and one line puts it on any web page." | **Any browser. One line to embed.** Laptop, tablet, phone; the one-line `<iframe>` |
-| 0:14-0:24 | "About five thousand already, with more every day. Each one is tagged by subject, grade and Bloom's level, so you can find one and reuse it, not rebuild it." | **5,000 MicroSims, and growing**, then **Search - Find similar - Reuse**: the faceted search narrows to physics + Apply, then Similar MicroSims (75 % similar) |
-| 0:24-0:30 | "MicroSims for Education. Free for your classroom." | The book cover and dmccreary.github.io/microsims |
+| 0:11-0:15 | "It runs in any browser, and one line puts it on any web page." | **Any browser. One line to embed.** Laptop, tablet, phone; the one-line `<iframe>` |
+| 0:15-0:24 | "About five thousand already, with more every day. Each one is tagged by subject, grade and Bloom's level, so you can find one and reuse it, not rebuild it." | **5,000 MicroSims, and growing**, then **Search - Find similar - Reuse**: the faceted search narrows to physics + Apply, then Similar MicroSims (75 % similar) |
+| 0:25-0:30 | "MicroSims for Education. Free for your classroom." | The book cover and dmccreary.github.io/microsims |
 
 Every word is also shown in Bounce's speech bubble, the spoken word highlighted, for viewers
 with the sound off. "5,000" is the number of MicroSims that exist; the search index held 3,764
@@ -72,11 +72,11 @@ Override the paths with `TTS_PYTHON`, `RENDER_BIN`, `KIT_VIDEO_SKILL` or `VIDEO_
 
 ## Changing it
 
-- **Words:** edit `narration.json` (each line's `at` is the second it starts; the pause after
-  "Hi, I'm Bounce!" is the gap before the second line), rebuild, then check the picture still lines up with the new
+- **Words:** edit `narration.json` (each line's `at` is the second it starts; "Hi!"
+  and "I'm Bounce!" are separate lines because the voice barely pauses at a comma), rebuild, then check the picture still lines up with the new
   times in `narration.js`. The keyframe percentages in `animation.html` are seconds / 30 x 100,
   and their comments name the word each event follows.
 - **Screenshots:** `python3 -I media/promo-30s/capture.py` (from the `mkdocs` env).
 - **Music:** the `music` block in `video.json` (see the skill's `references/soundtrack-guide.md`).
-  Its accents land on the AI build (8.5 s), the embed line (12.15 s), the count (14.9 s), the
-  filter clicks (18.85, 19.75, 20.9 s), the similar match (21.6 s) and "Free" (25.8 s).
+  Its accents land on the AI build (9.05 s), the embed line (12.7 s), the count (15.45 s), the
+  filter clicks (19.4, 20.3, 21.43 s), the similar match (22.12 s) and "Free" (26.38 s).
